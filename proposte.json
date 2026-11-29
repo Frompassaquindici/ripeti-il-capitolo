@@ -59,6 +59,21 @@
    "id": "w48-voce-impressioni",
    "doi": "10.1073/pnas.2318361121",
    "titolo": "Voce e impressioni nel cervello (Lavan et al., PNAS 2024)"
+  },
+  {
+   "id": "w49-scuse-risarcimento",
+   "doi": "10.3389/fpsyg.2020.00284",
+   "titolo": "Scuse e risarcimento calmano corpo e rabbia (Witvliet et al., Front Psychol 2020)"
+  },
+  {
+   "id": "w49-riformulare-arousal",
+   "doi": "10.1037/a0025719",
+   "titolo": "Rivalutare l'attivazione sotto stress (Jamieson, Nock, Mendes, J Exp Psychol Gen 2012)"
+  },
+  {
+   "id": "w49-orazio-dolendum-est",
+   "doi": "",
+   "titolo": "Orazio, Ars poetica 101-107 e 112-113, si vis me flere dolendum est primum ipsi tibi"
   }
  ],
  "batches": [
@@ -947,6 +962,452 @@
         "Respira prima di parlare: l'attacco parte dal primo suono."
        ],
        "note": "Applicazione mia. Lo studio usa vocali sostenute da 400 millisecondi e non testa interventi: non dice come cambiare una voce né quanto contano le parole dopo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-w49",
+   "from": "2026-11-30",
+   "papers": [
+    {
+     "id": "w49-scuse-risarcimento",
+     "chapter": "Le scuse calmano il corpo, il gesto concreto calma la rabbia: servono entrambi",
+     "author": "Witvliet, Root Luna, Worthington, Tsang · Frontiers in Psychology, 2020",
+     "confidence": 1,
+     "transcript": "",
+     "summary": "In 61 studenti che immaginano di subire un furto, scuse complete e restituzione abbassano entrambe il non-perdono (da 40,0 a 24,5 su una scala 12-60 con tutte e due) e alzano empatia e perdono. La restituzione pesa di più su rabbia e gratitudine, ma solo le scuse calmano il cuore.",
+     "images": [
+      {
+       "title": "Il biglietto con quattro timbri",
+       "text": "Sullo zerbino di una casa scassata c'è un biglietto lungo con quattro timbri giganti: 'era sbagliato', 'mi dispiace', 'lo farei diverso', 'mai più'. Codifica i pezzi della scusa completa usata nello studio."
+      },
+      {
+       "title": "Il pacco marrone che sputa banconote",
+       "text": "Un pacco marrone senza mittente si apre sul tavolo: escono portafoglio, orologio e sessanta dollari che si srotolano come lingue, con un bigliettino 'per il disturbo'. Codifica la restituzione concreta, il gesto."
+      },
+      {
+       "title": "Il termometro a quattro tacche",
+       "text": "Un termometro da muro con quattro tacche: 40,0 con niente, 33,1 con le scuse, 28,1 con il gesto, 24,5 con entrambi. Il mercurio scende a ogni oggetto che aggiungi. Codifica il non-perdono, che cala da 40 a 24,5."
+      },
+      {
+       "title": "Il cuore con il biglietto sul petto",
+       "text": "Una pompa a forma di cuore batte forte, poi qualcuno le appoggia sopra il biglietto delle scuse e rallenta, mentre il pacco appoggiato accanto non cambia niente al ritmo. Codifica che solo le scuse calmano frequenza cardiaca e sforzo del cuore."
+      },
+      {
+       "title": "La fronte a fisarmonica",
+       "text": "Una fronte di gomma, corrugata come una fisarmonica, si stira di colpo quando arriva il pacco marrone, e un po' meno quando arriva il biglietto. Codifica che il muscolo del cipiglio si distende soprattutto con la restituzione."
+      },
+      {
+       "title": "Il sacco di gratitudine",
+       "text": "Un sacco di iuta con scritto 'grazie' si riempie: quasi vuoto con niente (3 su 20), mezzo pieno con le scuse (7), strapieno con il pacco (15) e fino all'orlo con tutti e due (16,4). Codifica la gratitudine, che esplode con il gesto concreto."
+      }
+     ],
+     "phrases": [
+      "Scusarsi bene sono quattro cose: era sbagliato, mi dispiace, lo farei diverso, non si ripete. Se ne manca una, ti sei fermato prima.",
+      "Le parole abbassano il battito, i fatti abbassano la rabbia. Chi ha sbagliato porta tutte e due.",
+      "Mi dici che ti dispiace? Bene. Adesso dimmi cosa rimetti a posto.",
+      "Il corpo di chi ti ascolta non reagisce uguale a una parola e a un gesto: una calma il cuore, l'altro la rabbia.",
+      "Non basta dire scusa. Devi dire anche cosa faresti diversamente."
+     ],
+     "quotes": [
+      "Prior research has found that apology and restitution can each foster forgiveness. (Witvliet et al. 2020)"
+     ],
+     "deep": [
+      {
+       "title": "Cos'è e da dove viene",
+       "text": "Gli autori trattano il perdono come perdono emotivo: emozioni positive verso l'altro, come compassione ed empatia, che prendono il posto di quelle del non-perdono, come rabbia, paura, motivi di vendetta o di evitamento. Scuse e restituzione sono per loro 'risposte di riparazione' con cui chi ha fatto il torto si assume la responsabilità. Si appoggiano all'idea di 'divario di ingiustizia' (Davis e colleghi, 2016): la distanza tra l'ingiustizia subita e la giustizia desiderata."
+      },
+      {
+       "title": "Disegno dello studio",
+       "text": "61 studenti universitari (32 uomini e 29 donne, età media 18,9, 54 bianchi) in una sessione da 2 ore. Ognuno immagina un furto in casa (50 dollari, monetine, un orologio, un ricordo caro, le carte di credito) e quattro esiti, in ordine bilanciato: solo scuse, solo restituzione, entrambe, niente. Ogni condizione è ripetuta 8 volte, con 16 secondi di immaginazione. Si misurano questionari, frequenza cardiaca, pressione sistolica e attività dei muscoli del viso."
+      },
+      {
+       "title": "Cosa c'era nelle scuse e nel gesto",
+       "text": "Le scuse erano un biglietto anonimo: 'è stato sbagliato da parte mia', senso di colpa, 'se potessi rifarlo chiederei aiuto invece di rubare', 'non lo farò mai più', 'mi dispiace tanto'. La restituzione era un pacco con portafoglio intatto, orologio e 60 dollari, con la frase 'ecco la tua roba e dei soldi per il disturbo'. La condizione 'entrambe' univa le due cose. Gli autori parlano di scuse 'thorough', cioè complete."
+      },
+      {
+       "title": "Risultati sul perdono",
+       "text": "Non-perdono (scala 12-60): 40,0 senza niente, 33,1 con le scuse, 28,1 con la restituzione, 24,5 con entrambe. Empatia (8-48): 12,7, 20,2, 23,8, 30,5. Perdono (6-30): 10,7, 14,0, 16,7, 19,7. Gli effetti principali di scuse e restituzione sono grandi (ηp² tra 0,57 e 0,69). Per il non-perdono c'è un'interazione: la restituzione conta più delle scuse, e insieme riducono più di ciascuna da sola."
+      },
+      {
+       "title": "Risultati sulle emozioni",
+       "text": "Su scala 0-20, la rabbia scende da 16,2 (niente) a 12,8 (scuse), 7,2 (gesto), 5,4 (entrambe). La gratitudine sale da 3,0 a 7,0, 15,1 e 16,4. La valenza positiva sale da 3,6 a 8,5, 15,2 e 16,6. Per rabbia e valenza, aggiungere le scuse alla restituzione non cambiava niente di significativo. Per la gratitudine gli effetti si sommavano. Aumentava anche il senso di controllo."
+      },
+      {
+       "title": "Risultati sul corpo",
+       "text": "Le scuse, e solo le scuse, riducevano la reattività della frequenza cardiaca (ηp² = 0,08), del prodotto frequenza-pressione, un indicatore di stress cardiaco (ηp² = 0,09, e ancora di più nel recupero, ηp² = 0,28) e del muscolo sotto l'occhio (ηp² = 0,10). La restituzione non aveva effetto significativo su queste misure. Il muscolo del cipiglio si rilassava con entrambe, ma più con la restituzione (ηp² = 0,23, contro 0,08 delle scuse)."
+      },
+      {
+       "title": "Studi collegati citati nel testo",
+       "text": "In studi di laboratorio in cui i partecipanti venivano molestati a parole durante calcoli difficili, chi non riceveva scuse recuperava peggio la pressione sistolica, soprattutto se molto ostile. Uno studio con un gioco di ruolo di giustizia riparativa ha trovato che la vittima e sua madre perdonavano di più con scuse e restituzione insieme, mentre la madre dell'autore perdonava allo stesso modo in ogni condizione. Un altro studio ha visto che le scuse favorivano il perdono dichiarato e la restituzione quello comportamentale."
+      },
+      {
+       "title": "Perché il corpo risponde alle scuse (ipotesi degli autori)",
+       "text": "Gli autori non lo hanno testato. Ipotizzano che le scuse segnalino empatia e sostegno sociale da parte di chi ha sbagliato, e questo ridurrebbe lo stress fisico più di un risarcimento materiale. Notano anche un'interazione con il sesso sulla pressione media (F(1,53) = 5,45): negli uomini saliva con le scuse, nelle donne calava, ma il calo non era affidabile."
+      },
+      {
+       "title": "Limiti dello studio",
+       "text": "Il furto era immaginato e anonimo, quindi manca il realismo di un torto vero, anche se tutti dicevano di riuscire a immaginarlo e chi lo aveva subito davvero (21%) rispondeva come gli altri. Il campione è di studenti giovani, in gran parte bianchi, in un solo luogo. Le scuse erano scritte, non dette in faccia. Gli autori indicano come passo successivo i casi reali. Applicazione mia: con un cliente o un amico la relazione è diversa da un ladro sconosciuto."
+      }
+     ],
+     "concepts": [],
+     "data": [
+      "Witvliet CVO, Root Luna LM, Worthington EL Jr, Tsang JA. Front Psychol 2020;11:284. DOI 10.3389/fpsyg.2020.00284",
+      "61 studenti (32 uomini, 29 donne), disegno 2 scuse x 2 restituzione, entro i partecipanti, scenario di furto immaginato",
+      "Non-perdono (TRIM 12-60): 40,0 niente, 33,1 scuse, 28,1 restituzione, 24,5 entrambe",
+      "Solo le scuse: frequenza cardiaca (ηp² 0,08), prodotto frequenza-pressione (0,09), recupero (0,28), muscolo sotto l'occhio (0,10)",
+      "Testo completo letto (PubMed Central PMC7082420, Frontiers, accesso aperto)"
+     ],
+     "unclear": [],
+     "questions": [
+      {
+       "q": "Cosa rappresenta il termometro a quattro tacche?",
+       "ideal": "Il non-perdono su una scala 12-60: 40,0 senza niente, 33,1 con le scuse, 28,1 con la restituzione, 24,5 con entrambe."
+      },
+      {
+       "q": "Spiega con parole tue cosa fanno le scuse e cosa fa la restituzione in chi ha subito il torto.",
+       "ideal": "Entrambe riducono non-perdono e rabbia e alzano empatia e perdono. La restituzione pesa di più su rabbia, gratitudine e muscolo del cipiglio. Solo le scuse calmano frequenza cardiaca e stress cardiaco."
+      },
+      {
+       "q": "Quali pezzi aveva la scusa completa dello studio?",
+       "ideal": "Ammettere che era sbagliato, dire che dispiace per il danno, dire cosa si farebbe diversamente e impegnarsi a non ripeterlo."
+      },
+      {
+       "q": "Hai sbagliato con una persona e puoi anche rimediare. Come costruisci la riparazione?",
+       "ideal": "Scuse in quattro pezzi e un gesto concreto che ripari il danno: insieme riducono il non-perdono più di ciascuno da solo."
+      },
+      {
+       "q": "Che limiti ha lo studio?",
+       "ideal": "Il furto era solo immaginato e con uno sconosciuto, il campione è di giovani studenti, le scuse erano scritte. Gli autori chiedono studi su casi reali."
+      }
+     ],
+     "tools": [
+      {
+       "title": "Scuse in quattro pezzi",
+       "when": "Quando hai fatto un torto a qualcuno e devi scusarti, di persona o per messaggio.",
+       "steps": [
+        "Di' che era sbagliato, senza giri: 'ho sbagliato a fare questa cosa'.",
+        "Di' che ti dispiace per il danno che ha subito, nominandolo.",
+        "Di' cosa faresti diversamente se potessi tornare indietro.",
+        "Impegnati a non ripeterlo, in una frase sola, senza scuse aggiuntive."
+       ],
+       "note": "Si basa sul testo del biglietto usato nello studio, che ha ridotto il non-perdono da 40,0 a 33,1 e ha calmato il cuore. La scomposizione in quattro passi è applicazione mia. Limite: lo scenario era immaginato e scritto."
+      },
+      {
+       "title": "Scuse più gesto concreto",
+       "when": "Quando il torto ha prodotto un danno che puoi riparare, come tempo perso, soldi, un lavoro da rifare.",
+       "steps": [
+        "Individua cosa ha perso concretamente l'altro.",
+        "Rimedia o restituisci prima possibile, anche in modo piccolo e preciso.",
+        "Accompagna il gesto con le quattro scuse, di persona o per iscritto.",
+        "Non chiedere in cambio il perdono: lascia che arrivi dopo."
+       ],
+       "note": "Nello studio entrambe insieme portavano il non-perdono a 24,5 contro 33,1 con le sole scuse e 28,1 con il solo gesto. L'ultimo passo è applicazione mia, non testata. Limite: il 'gesto' erano 60 dollari e gli oggetti rubati, non un danno relazionale."
+      },
+      {
+       "title": "Se non puoi risarcire, scusati comunque in modo completo",
+       "when": "Quando il danno non si può riparare, come un ritardo, una parola detta o una promessa saltata.",
+       "steps": [
+        "Non rimandare per paura di sembrare debole.",
+        "Fai le quattro scuse complete, senza giustificazioni in mezzo.",
+        "Aggiungi una cosa concreta che farai la prossima volta e poi falla.",
+        "Resta presente mentre l'altro si arrabbia: nello studio le scuse calmavano soprattutto il corpo."
+       ],
+       "note": "Nello studio le sole scuse abbassavano il non-perdono (40,0 a 33,1) e riducevano frequenza cardiaca e stress cardiaco. L'adattamento a danni non riparabili è applicazione mia. Limite principale: le scuse da sole contano meno del gesto su rabbia e gratitudine."
+      }
+     ]
+    },
+    {
+     "id": "w49-riformulare-arousal",
+     "chapter": "Vedere l'agitazione come aiuto, e non come minaccia, cambia come il corpo reagisce",
+     "author": "Jamieson, Nock, Mendes · Journal of Experimental Psychology: General, 2012",
+     "confidence": 1,
+     "transcript": "",
+     "summary": "In 49 adulti che tengono un discorso davanti a due valutatori ostili, chi aveva imparato a leggere l'attivazione del corpo come funzionale ha mostrato una risposta cardiovascolare più adattiva (più gittata cardiaca, meno resistenza dei vasi) e meno attenzione alle parole negative. L'attivazione non scende: cambia come il corpo la usa.",
+     "images": [
+      {
+       "title": "Il tamburo con il cartello",
+       "text": "Un tamburo gigante batte forte dentro il petto e porta appeso un cartello: 'aiuto, non guasto'. Codifica l'idea centrale: l'attivazione del corpo va letta come funzionale e utile alla prestazione."
+      },
+      {
+       "title": "I due giudici imbronciati",
+       "text": "Due giudici in poltrona, con sopracciglia aggrottate e braccia incrociate, ascoltano un discorso di cinque minuti e poi ti fanno contare a ritroso di 7 partendo da 996. Codifica il compito stressante usato nello studio."
+      },
+      {
+       "title": "Il tubo che si allarga",
+       "text": "Una pompa spinge più acqua in un tubo di gomma che si allarga come una manica. Codifica la risposta di sfida del gruppo che ha riletto l'agitazione: più gittata cardiaca e meno resistenza dei vasi."
+      },
+      {
+       "title": "Il tubo schiacciato dalla morsa",
+       "text": "Lo stesso tubo, ma stretto in una morsa, mentre la pompa fatica a spingere. Codifica la risposta di minaccia dei gruppi di controllo: più resistenza dei vasi e meno gittata."
+      },
+      {
+       "title": "La X sul muro",
+       "text": "Una X enorme dipinta sul muro a sinistra dei giudici, e una persona che la fissa con gli occhi spalancati per non guardarli. Codifica il gruppo 'ignora' che ha provato a non guardare la fonte di stress, e non ha fatto meglio di chi rileggeva l'agitazione."
+      },
+      {
+       "title": "Le parole nere che inciampano",
+       "text": "Una lista di cento parole nere stampate a colori, e gli occhi di chi legge che inciampano su ognuna. Chi aveva riletto l'agitazione scivola più veloce. Codifica l'attenzione ridotta alle parole negative misurata con l'emotional Stroop."
+      }
+     ],
+     "phrases": [
+      "Il cuore che accelera prima di parlare è il corpo che si prepara a darti una mano.",
+      "Non devi calmarti. Devi cambiare il nome di quello che senti.",
+      "Far finta di niente non è una strategia: chi ha riletto l'agitazione ha battuto chi non faceva niente e chi fissava una X per non guardare i giudici.",
+      "Il corpo agitato non è un corpo in difficoltà. Dipende da cosa gli racconti che significa.",
+      "Prima di entrare: sì, il cuore va forte. Bene. Sta lavorando per te."
+     ],
+     "quotes": [
+      "reappraising arousal shows physiological and cognitive benefits (Jamieson et al. 2012, abstract)"
+     ],
+     "deep": [
+      {
+       "title": "Cos'è e da dove viene",
+       "text": "La rivalutazione dell'attivazione (arousal reappraisal) consiste nel reinterpretare i segnali del corpo sotto stress, come il cuore che accelera, come funzionali e utili alla prestazione. Si fonda sul modello biopsicosociale di sfida e minaccia (Blascovich e colleghi, 1999): in un compito attivo, se le risorse percepite bastano per le richieste si ha sfida, se le richieste le superano si ha minaccia. Entrambe attivano l'asse simpatico-adrenomidollare, ma la sfida dà più efficienza cardiaca e vasi dilatati, la minaccia vasocostrizione e orientamento all'evitamento."
+      },
+      {
+       "title": "Perché in teoria funziona",
+       "text": "Il cuore che batte e il respiro corto vengono spesso letti come ansia, e questo fa sembrare le richieste più grandi delle risorse. Cambiare la lettura dei segnali dovrebbe spostare la valutazione verso la sfida. Gli autori citano la clinica: negli attacchi di panico c'è 'paura della paura', cioè paura delle sensazioni corporee, e la terapia cognitivo-comportamentale funziona anche correggendo l'interpretazione di segnali innocui. Nel testo la minaccia, a breve termine, peggiora le decisioni e a lungo termine si associa a invecchiamento cerebrale accelerato, declino cognitivo e malattie cardiovascolari."
+      },
+      {
+       "title": "Disegno dello studio",
+       "text": "50 volontari (25 uomini e 25 donne, età media 21,88) reclutati a Cambridge, Massachusetts; uno si è ritirato, ne restano 49. Tre condizioni a caso: rivalutazione (l'attivazione non è dannosa, il corpo risponde per aiutarti e aiuta la prestazione), 'ignora' (fissa una X a sinistra dei valutatori) e nessun intervento. L'intervento durava 10-15 minuti: istruzioni, tre riassunti di articoli (alcuni veri, altri inventati per coincidere con il messaggio) e due domande dopo ciascuno. Ai partecipanti non si diceva che il compito fosse meno impegnativo."
+      },
+      {
+       "title": "Compito e misure",
+       "text": "Il compito è il Trier Social Stress Test: discorso videoregistrato di 5 minuti davanti a due valutatori che davano segnali negativi (sopracciglia aggrottate, braccia incrociate), poi 5 minuti di calcolo a mente da 996 sottraendo 7. Misure: gittata cardiaca (sangue pompato al minuto, gittata sistolica per frequenza), resistenza periferica totale (pressione media diviso gittata per 80), reattività calcolata come primo minuto del discorso meno ultimo minuto di baseline, questionario risorse e richieste da 1 a 7, e un emotional Stroop con due liste da 100 parole."
+      },
+      {
+       "title": "Risultati sul corpo",
+       "text": "Chi aveva riletto l'attivazione mostrava resistenza periferica più bassa (d = 0,81 contro nessun intervento, d = 0,63 contro 'ignora') e gittata cardiaca più alta (d = 0,76 e d = 0,62). Insieme indicano una risposta adattiva da sfida. Non cambiava il periodo di pre-eiezione (p = 0,252), indice della forza di contrazione del cuore: l'attivazione simpatica restava, non veniva smorzata."
+      },
+      {
+       "title": "Risultati su risorse e attenzione",
+       "text": "Risorse percepite (1-7): 5,88 per la rivalutazione contro 5,11 (nessun intervento, d = 0,60) e 5,00 ('ignora', d = 0,69). Nessun effetto su richieste percepite, stress soggettivo ed emozioni. Emotional Stroop: meno interferenza dalle parole negative rispetto a 'ignora' (d = 0,77, p = 0,013) e, al limite della significatività, rispetto a nessun intervento (d = 0,58, p = 0,055). Errori sulla lista negativa: 0,46 contro 1,12 e 0,63. Un profilo cardiovascolare più adattivo era legato a meno attenzione alle parole negative (β = -0,282, p = 0,036)."
+      },
+      {
+       "title": "Confronto con la clinica",
+       "text": "Gli autori notano che l'effetto della rivalutazione sull'attenzione alle parole negative (d = 0,59 contro la condizione di riorientamento dell'attenzione) è in linea con quello di un allenamento dell'attenzione in persone clinicamente ansiose (d = 0,42, studio di Amir e colleghi, 2008), pur avvertendo che i confronti tra esperimenti vanno fatti con cautela. La rivalutazione, a differenza di mindfulness e respirazione, non mira a ridurre l'attivazione ma a cambiarne il significato."
+      },
+      {
+       "title": "Limiti dello studio",
+       "text": "Gli autori avvertono che la direzione causale tra fisiologia e attenzione non è chiara: la rivalutazione potrebbe agire sul corpo e questo sull'attenzione, o il contrario, o c'è una terza variabile. Il vantaggio sull'attenzione rispetto a nessun intervento era solo marginale (p = 0,055). Le misure sono cardiovascolari, attentive e questionari, e nel testo non c'è alcuna misura della qualità del discorso. I gruppi erano piccoli (circa 16 persone, calcolo mio) e di giovani adulti in laboratorio."
+      }
+     ],
+     "concepts": [],
+     "data": [
+      "Jamieson JP, Nock MK, Mendes WB. J Exp Psychol Gen 2012;141(3):417-422. DOI 10.1037/a0025719",
+      "49 analizzati su 50 (25 uomini, 25 donne, età media 21,88); tre gruppi: rivalutazione, 'ignora', nessun intervento",
+      "Resistenza periferica più bassa (d 0,81 e 0,63) e gittata cardiaca più alta (d 0,76 e 0,62) nel gruppo rivalutazione",
+      "Risorse percepite 5,88 contro 5,11 e 5,00 (scala 1-7); nessun effetto su richieste e stress soggettivo",
+      "Testo completo letto (PubMed Central PMC3410434)"
+     ],
+     "unclear": [],
+     "questions": [
+      {
+       "q": "Cosa rappresentano il tubo che si allarga e il tubo schiacciato dalla morsa?",
+       "ideal": "La risposta di sfida (gittata più alta e meno resistenza dei vasi) del gruppo che rilegge l'agitazione, contro la risposta di minaccia dei gruppi di controllo."
+      },
+      {
+       "q": "Spiega con parole tue cosa si faceva nel gruppo di rivalutazione e cosa non si faceva.",
+       "ideal": "Si insegnava che l'attivazione del corpo non è dannosa ma aiuta la prestazione. Non si diceva che il compito fosse meno stressante e non si cercava di calmare il corpo."
+      },
+      {
+       "q": "Quali risultati principali ha dato la rivalutazione, con almeno un numero?",
+       "ideal": "Meno resistenza periferica (d 0,81 contro nessun intervento), più gittata cardiaca (d 0,76), più risorse percepite (5,88 contro 5,11) e meno attenzione alle parole negative rispetto a 'ignora' (d 0,77)."
+      },
+      {
+       "q": "Quale strumento usi prima di parlare in pubblico e come si fa?",
+       "ideal": "Riformulare il battito: notare i segnali, nominarli come il corpo che si prepara, dire cosa fanno, non provare a spegnerli e andare avanti."
+      },
+      {
+       "q": "Che limiti dichiarano gli autori?",
+       "ideal": "Non si sa la direzione causale tra corpo e attenzione, il vantaggio sull'attenzione contro nessun intervento è solo marginale, non c'è una misura della prestazione e il campione è piccolo."
+      }
+     ],
+     "tools": [
+      {
+       "title": "Riformula il battito prima di parlare",
+       "when": "Prima di una call, di un video, di una presentazione o di una conversazione difficile.",
+       "steps": [
+        "Nota i segnali senza combatterli: cuore che accelera, respiro corto.",
+        "Dillo a voce o a mente: 'è il corpo che si prepara'.",
+        "Aggiungi cosa fa: manda al corpo e al cervello quello che serve per rendere.",
+        "Non provare a calmarti: lascia l'attivazione dov'è e comincia."
+       ],
+       "note": "Si basa sull'istruzione data nello studio, che alzava la gittata cardiaca e abbassava la resistenza. La versione da 20 secondi è applicazione mia, non testata: nello studio erano 10-15 minuti di lettura con domande. Limite: non c'è una misura della qualità del discorso."
+      },
+      {
+       "title": "Il contrario di 'calmati'",
+       "when": "Quando un cliente o un amico è agitato prima di una prova.",
+       "steps": [
+        "Non dire 'calmati': chiedi 'cosa senti nel corpo?'.",
+        "Fagli dare un nome ai segnali, come cuore veloce o mani calde.",
+        "Digli che sono il corpo che si prepara e che nello studio aiutavano chi li leggeva così.",
+        "Fagli ripetere la frase con parole sue e poi fallo partire."
+       ],
+       "note": "Si basa sul gruppo 'ignora', che non ha fatto meglio della rivalutazione. L'uso con un cliente è applicazione mia. Limite: nello studio il compito era un discorso in laboratorio con giovani adulti."
+      },
+      {
+       "title": "Il controllo risorse e richieste",
+       "when": "Quando una situazione ti sembra troppo grande.",
+       "steps": [
+        "Scrivi cosa chiede la situazione: tre voci, per esempio il tempo, il pubblico, il rischio.",
+        "Scrivi cosa hai a disposizione: tre voci, per esempio preparazione, esperienza, aiuto.",
+        "Chiediti quale colonna è più lunga e quanto davvero.",
+        "Se le richieste vincono, scegli una risorsa da aggiungere. Se vincono le risorse, rileggi il battito come aiuto."
+       ],
+       "note": "Applicazione mia, dal modello sfida e minaccia. Lo studio ha alzato le risorse percepite (5,88 contro 5,11) senza cambiare le richieste percepite, e non testa questo esercizio."
+      }
+     ]
+    },
+    {
+     "id": "w49-orazio-dolendum-est",
+     "chapter": "Se vuoi commuovere qualcuno, devi sentirlo tu per primo",
+     "author": "Orazio, Ars poetica, vv. 101-107 e 112-113",
+     "confidence": 1,
+     "transcript": "",
+     "summary": "Orazio dice ai poeti drammatici: i volti umani ridono con chi ride e piangono con chi piange, quindi se vuoi che io pianga devi soffrire tu per primo. Se invece recito male la parte, o mi addormento o rido: parole e condizione di chi parla devono combaciare.",
+     "images": [
+      {
+       "title": "Il pubblico che segue il volto",
+       "text": "In un teatro un attore ride e tutta la platea ride con lui, poi piange e la platea piange. Codifica l'idea che i volti umani rispondono a chi ride e a chi piange (ut ridentibus adrident)."
+      },
+      {
+       "title": "La sedia con il cartello 'prima tu'",
+       "text": "Una sedia di cartone al centro del palco con un cartello gigante: 'prima tu'. Chi ci si siede soffre per primo. Codifica dolendum est primum ipsi tibi."
+      },
+      {
+       "title": "Telefo che molla i palloni",
+       "text": "Un re in miseria, vestito di stracci, lascia cadere a terra palloni di gomma e parole lunghe un metro e mezzo, e parla piano come al mercato. Codifica che per toccare il cuore del pubblico si lascia il linguaggio gonfio (versi 95-98)."
+      },
+      {
+       "title": "Metà sala dorme, metà ride",
+       "text": "Una sala dove metà del pubblico russa e l'altra metà ride, mentre un attore recita le sue battute senza crederci. Codifica aut dormitabo aut ridebo."
+      },
+      {
+       "title": "Cavalieri e fanti con le lacrime di risata",
+       "text": "Una fila di cavalieri e di fanti con l'elmo in mano che ridono a crepapelle davanti a un mendicante che parla da imperatore. Codifica che le parole stonate rispetto alla condizione di chi parla fanno ridere (versi 112-113)."
+      },
+      {
+       "title": "La lingua che traduce il cuore",
+       "text": "Una lingua gigante in abito da sera traduce a voce alta un cuore che parla una lingua muta, davanti a una platea. Codifica che prima la natura ci forma dentro e poi la lingua è l'interprete (versi 110-111)."
+      }
+     ],
+     "phrases": [
+      "Se vuoi che qualcuno senta qualcosa, comincia a sentirlo tu. Il resto è recitazione, e si vede.",
+      "Orazio lo diceva duemila anni fa: dolendum est primum ipsi tibi. Prima senti, poi parli.",
+      "Parole giuste dette senza sentirle: o mi addormento o mi viene da ridere.",
+      "Una frase stonata rispetto a chi la dice fa ridere anche i cavalieri. Prima guarda chi hai davanti.",
+      "Non basta il testo bello. Deve anche trascinare l'ascoltatore dove vuoi portarlo."
+     ],
+     "quotes": [
+      "Ut ridentibus adrident, ita flentibus adflent / humani voltus: si vis me flere, dolendum est / primum ipsi tibi. (Orazio, Ars poetica 101-103)",
+      "Come i volti umani sorridono con chi ride, così piangono con chi piange: se vuoi che io pianga, devi soffrire tu per primo. (Orazio, Ars poetica 101-103, traduzione mia)",
+      "Male si mandata loqueris, aut dormitabo aut ridebo. (Orazio, Ars poetica 104-105)",
+      "Se reciti male la parte che ti è stata affidata, o mi addormento o mi metto a ridere. (Orazio, Ars poetica 104-105, traduzione mia)",
+      "Si dicentis erunt fortunis absona dicta, Romani tollent equites peditesque cachinnum. (Orazio, Ars poetica 112-113)",
+      "Se le parole stonano con la condizione di chi parla, cavalieri e fanti romani scoppieranno a ridere. (Orazio, Ars poetica 112-113, traduzione mia)"
+     ],
+     "deep": [
+      {
+       "title": "L'opera e l'autore",
+       "text": "L'Ars poetica, detta anche Epistula ad Pisones, è una lettera in esametri in cui Orazio (65-8 a.C.) dà consigli sulla composizione poetica, in particolare su teatro e tragedia. Il passo sul pianto e sul riso sta nei versi 101-107. Non è un trattato di oratoria: si rivolge a chi scrive per il teatro."
+      },
+      {
+       "title": "Il contesto del passo",
+       "text": "Nei versi 99-100 Orazio dice che non basta che le poesie siano belle: devono essere 'dulcia', cioè capaci di commuovere, e portare l'animo di chi ascolta dove vogliono ('quocumque volent animum auditoris agunto'). Nei versi 95-98 fa l'esempio di Telefo e Peleo, eroi tragici ridotti a poveri ed esuli, che mettono da parte le 'ampullas et sesquipedalia verba', cioè le parole gonfie e lunghe un piede e mezzo, se vogliono toccare il cuore dello spettatore."
+      },
+      {
+       "title": "La frase e come si legge",
+       "text": "'Dolendum est' è un gerundivo impersonale che esprime obbligo: 'è necessario soffrire', e 'primum ipsi tibi' indica chi deve farlo, tu per primo. La frase non dice 'recita il dolore' ma 'prova il dolore'. Il verbo 'adrident / adflent' indica che il volto di chi ascolta risponde in modo simmetrico a quello di chi parla. Che questo sia contagio emotivo o mimica è una lettura moderna mia, Orazio non la formula."
+      },
+      {
+       "title": "Il rovescio: aut dormitabo aut ridebo",
+       "text": "Subito dopo (versi 104-105) Orazio avverte che se Telefo o Peleo recitano male la parte ('male si mandata loqueris'), il pubblico o dorme o ride. È l'altra faccia della regola: senza dolore sentito, le parole non commuovono, e se stonano fanno l'effetto opposto."
+      },
+      {
+       "title": "Parole che combaciano con la condizione",
+       "text": "Nei versi 105-107 Orazio abbina il registro all'emozione: parole tristi si addicono a un volto afflitto, parole piene di minacce a chi è irato, parole giocose a chi scherza, parole serie a chi è severo. Nei versi 108-111 spiega perché: la natura ci forma dentro per ogni condizione di fortuna, ci fa gioire, o ci spinge all'ira, o ci abbatte con un dolore grave, e poi la lingua porta fuori i moti dell'animo come interprete. Nei versi 112-113: se le parole stonano con la fortuna di chi parla, i cavalieri e i fanti romani scoppiano a ridere."
+      },
+      {
+       "title": "Testo e varianti",
+       "text": "Le edizioni oscillano su alcune parole: 'adrident' e 'arrident', 'adflent' e 'adsunt', 'tum' e 'tunc', e 'voltus' e 'vultus'. Il senso non cambia. Qui si segue il testo di Perseus (Tufts), controllato su Wikisource latina. La numerazione 101-103 segue le stesse edizioni."
+      },
+      {
+       "title": "Quando usarla oggi (applicazione mia)",
+       "text": "Prima di una storia, di un discorso, di un messaggio che deve toccare l'altro: la formula serve a scegliere un racconto in cui senti davvero quello che dici, e a controllare che il tono combaci con la persona che hai davanti. Non è una tecnica testata: è una lettura mia del passo, che nel testo originale riguarda la tragedia."
+      },
+      {
+       "title": "Equivoci e limiti",
+       "text": "Equivoco comune: pensare che serva recitare l'emozione. Orazio dice di provarla, e subito dopo chiede coerenza tra parole e condizione. Secondo equivoco: usarla come se fosse una regola di oratoria, mentre il testo parla di tragedia teatrale, quindi l'applicazione a un discorso o a una conversazione è una lettura mia. Terzo: 'dolendum' non vuol dire esibire sofferenza personale in pubblico, ma sentire ciò che dici."
+      }
+     ],
+     "concepts": [],
+     "data": [
+      "Orazio, Ars poetica (Epistula ad Pisones), vv. 95-113",
+      "Testo verificato su Perseus Digital Library (Tufts) e su Wikisource latina",
+      "Varianti dichiarate: adrident / arrident, adflent / adsunt, tum / tunc",
+      "Traduzione italiana mia"
+     ],
+     "unclear": [],
+     "questions": [
+      {
+       "q": "Cosa rappresenta la sedia di cartone con il cartello 'prima tu'?",
+       "ideal": "La frase dolendum est primum ipsi tibi: se vuoi che l'altro senta dolore, devi sentirlo tu per primo."
+      },
+      {
+       "q": "Spiega con parole tue cosa vuole dire Orazio con 'si vis me flere, dolendum est primum ipsi tibi'.",
+       "ideal": "Che per commuovere qualcuno devi provare tu per primo il sentimento, perché i volti umani rispondono a chi ride e a chi piange."
+      },
+      {
+       "q": "Cosa succede se le parole stonano con la condizione di chi parla? Dì la frase in latino.",
+       "ideal": "Si dicentis erunt fortunis absona dicta, Romani tollent equites peditesque cachinnum: se le parole stonano, il pubblico scoppia a ridere."
+      },
+      {
+       "q": "Come usi la frase prima di raccontare una storia a un gruppo?",
+       "ideal": "Scelgo una storia in cui ho sentito davvero qualcosa, la richiamo nei dettagli e solo dopo parlo. Se non sento niente, cambio storia."
+      },
+      {
+       "q": "Quale limite ha l'uso di questa frase nel coaching?",
+       "ideal": "Orazio parla di teatro, non di oratoria, quindi l'applicazione è una lettura mia. E dolendum non vuol dire esibire il dolore ma sentirlo."
+      }
+     ],
+     "tools": [
+      {
+       "title": "Prima senti, poi parla",
+       "when": "Prima di raccontare una storia, fare un discorso o dire una cosa che deve toccare l'altro.",
+       "steps": [
+        "Scegli un momento in cui hai provato davvero quella emozione.",
+        "Richiamalo per venti secondi nei dettagli: luogo, voce, oggetti.",
+        "Parti dalla prima frase mentre senti ancora quel momento.",
+        "Se non senti niente, cambia storia: la formula non regge a un'emozione finta."
+       ],
+       "note": "Si basa su Orazio, Ars poetica 101-103. L'uso come routine di preparazione è applicazione mia, non testata. Limite: Orazio parla di tragedia teatrale."
+      },
+      {
+       "title": "Parole che combaciano con la persona",
+       "when": "Quando devi scegliere il tono con cui parlare a qualcuno.",
+       "steps": [
+        "Guarda chi hai davanti: afflitto, arrabbiato, giocoso, serio.",
+        "Scegli il registro che combacia: grave per chi soffre, pieno per chi è irato, leggero per chi scherza, serio per chi è severo.",
+        "Verifica sul suo volto: se non risponde, hai sbagliato registro.",
+        "Cambia tono subito, senza spiegare perché."
+       ],
+       "note": "Si basa su Ars poetica 105-107 e 112-113. L'uso nelle conversazioni è applicazione mia. Limite: Orazio descrive i personaggi di teatro."
+      },
+      {
+       "title": "La formula da tenere pronta",
+       "when": "Quando qualcuno ti chiede come rendere una storia o un discorso emozionanti.",
+       "steps": [
+        "Dì: 'Si vis me flere, dolendum est primum ipsi tibi'.",
+        "Traduci in una riga: se vuoi che io pianga, devi soffrire tu per primo.",
+        "Chiedigli: quando hai sentito davvero questa cosa?",
+        "Fagli raccontare solo quel momento, senza abbellire."
+       ],
+       "note": "Per l'uso in conversazione. La domanda finale è applicazione mia. Limite: la frase riguarda la tragedia, non ogni tipo di discorso."
       }
      ]
     }

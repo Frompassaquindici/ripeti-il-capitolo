@@ -1,5 +1,5 @@
 {
- "v": 5,
+ "v": 6,
  "cards": [
   {
    "id": "wow-cieco-che-vede",
@@ -225,6 +225,51 @@
    ],
    "warn": "Funziona meglio come storia dopo un gioco, non da sola. Non dire percentuali: non le ho verificate.",
    "src": "Shalom et al., PLoS One 2013, https://doi.org/10.1371/journal.pone.0058254"
+  },
+  {
+   "id": "wow-choice-blindness-sondaggio",
+   "kind": "trucco",
+   "title": "Gli fai difendere con convinzione l'opposto di quello che ha appena scritto, e non se ne accorge",
+   "say": "Hai appena spiegato per due minuti perché la pensi così. Peccato che sul foglio avessi scritto l'esatto contrario.",
+   "scene": "Aperitivo o viaggio in macchina con gli amici. Dici che stai preparando un sondaggio per gioco su idee leggere (mare o montagna, cena fuori o a casa). Glielo fai compilare con un voto da 1 a 9, poi gli fai rileggere ad alta voce due risposte, di cui una è stata rovesciata di nascosto. Chiedi 'quindi non sei d'accordo che...?', lo lasci spiegare e alla fine sveli il trucco.",
+   "steps": [
+    "Prepara su una cartellina rigida un foglio con 6-8 frasi leggere da valutare da 1 (per niente d'accordo) a 9 (del tutto d'accordo), per esempio 'Meglio il mare della montagna'.",
+    "Per due righe stampa sul foglio la versione opposta ('Meglio la montagna del mare') e sopra incolla, con colla molto leggera, un foglietto con la versione normale. Sul retro della cartellina metti un punto più adesivo.",
+    "Fagli votare tutte le frasi, poi fagli ripiegare la pagina sul retro: il foglietto resta attaccato dietro e sul foglio compaiono le frasi opposte.",
+    "Fagli rileggere ad alta voce due risposte, di cui una rovesciata, dicendo 'quindi non sei d'accordo che...?'. Lascia che spieghi il perché.",
+    "Alla fine svela tutto subito, ridendo, e racconta lo studio."
+   ],
+   "why": "Scegliere e giustificare sono due momenti separati: quando ci viene presentata come nostra una risposta, tendiamo a spiegarla, anche se è l'opposto di ciò che avevamo scelto. Gli autori vedono nel risultato un ruolo di auto-attribuzione e di razionalizzazione a posteriori nel modo in cui si formano e cambiano gli atteggiamenti.",
+   "facts": [
+    "Hall, Johansson e Strandberg (PLOS ONE, 2012): 160 volontari (100 donne, 17-69 anni), fermati mentre camminavano in un parco, danno un voto da 1 a 9 a 12 affermazioni morali; due risposte vengono poi rovesciate con un foglietto.",
+    "Il 47,2% delle risposte rovesciate è stato corretto (41,3% subito, 4,4% dopo): più della metà è passata senza che nessuno se ne accorgesse.",
+    "Il 69% dei partecipanti ha accettato almeno una delle due frasi rovesciate; la distanza media rovesciata era di 4,4 punti su 9.",
+    "Anche agli estremi della scala (1 o 9), il 31,4% dei casi rovesciati non è stato notato."
+   ],
+   "warn": "Nello studio le frasi erano su temi morali e a fine prova tutti sono stati informati: con gli amici usa frasi leggere e svela sempre il trucco, perché gli autori notano che l'opinione rovesciata potrebbe restare. Non funziona sempre: in circa metà dei casi chi se ne accorge dice 'ho segnato al contrario'. Più la persona è convinta, più è probabile che noti il cambio (r = 0,25 con i principi, 0,45 con i temi d'attualità). Frasi leggere, foglietto e scena sono una mia trasposizione: lo studio non le ha provate.",
+   "src": "Hall L, Johansson P, Strandberg T. Lifting the veil of morality: choice blindness and attitude reversals on a self-transforming survey. PLOS ONE 2012, https://doi.org/10.1371/journal.pone.0045457"
+  },
+  {
+   "id": "wow-risata-amico-o-partner",
+   "kind": "storia",
+   "title": "Tre secondi di risata bastano a capire se stai ridendo con un amico o con un partner da poco",
+   "say": "Un estraneo sente tre secondi della tua risata e indovina, più del caso, se stai parlando con un amico o con la persona con cui stai da poco.",
+   "scene": "A cena con la comitiva racconti lo studio e proponi il gioco: ognuno manda, con il permesso suo e dell'altro, due vocali brevi di una propria risata, una con un amico stretto e una con il partner. Mescoli i clip, li fai ascoltare senza dire a chi appartengono e il gruppo vota 'amico o partner?'. Ti aspetti di sbagliare spesso, e va bene così.",
+   "steps": [
+    "Chiedi a 4-6 persone di mandarti due vocali di 2-4 secondi con la loro risata: una con un amico stretto e una con il partner.",
+    "Mescola i clip e rinominali con numeri, senza dire di chi sono.",
+    "Falli ascoltare al gruppo e fai votare: amico o partner?",
+    "Conta le risposte esatte e confronta con lo studio: 57% nel primo, 67% nel terzo.",
+    "Racconta cosa cambia: con l'amico la risata suona più forte, variabile e dominante, con il partner da poco più morbida e meno dominante."
+   ],
+   "why": "La risata cambia con la persona che hai davanti. Gli autori ipotizzano (ipotesi 'vulnerable love') che nei primi mesi di una storia il tono si faccia più morbido e più sottomesso, perché si vuole sembrare poco minacciosi, mentre con l'amico la risata suona più spontanea. È un'ipotesi: lo studio misura come le risate vengono percepite, non perché cambiano.",
+   "facts": [
+    "Farley, Carson e Hughes (J Nonverbal Behav, 2022): 27 persone hanno telefonato per 5 minuti a un amico stretto e al partner (relazione sotto l'anno); 50 ascoltatori, su 52 risate, hanno indovinato il 57% delle volte (il caso è 50%).",
+    "Studio 3, con 252 ascoltatori di vari paesi e 12 risate: 67% di risposte esatte, 72% per le risate con l'amico e 62% per quelle con il partner.",
+    "Studio 2 (8 risate scelte tra le più riconoscibili): quelle con l'amico erano giudicate più forti (7,09 contro 2,82 su 9), più dominanti (7,47 contro 2,90) e meno ansimate (4,50 contro 6,18)."
+   ],
+   "warn": "Sono medie su gruppi di ascoltatori, non un rilevatore per il singolo: nello studio 1 si sbaglia più di 4 volte su 10. Le risate venivano da telefonate di 27 persone con partner da meno di un anno, e le 8 dello studio 2 erano le più riconoscibili, quindi le differenze di tono sono più nette del normale. Il gioco con i vocali è una mia idea, non testata.",
+   "src": "Farley SD, Carson D, Hughes SM. Just seconds of laughter reveals relationship status. J Nonverbal Behav 2022, https://doi.org/10.1007/s10919-022-00406-5"
   }
  ]
 }
