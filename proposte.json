@@ -74,6 +74,21 @@
    "id": "w49-orazio-dolendum-est",
    "doi": "",
    "titolo": "Orazio, Ars poetica 101-107 e 112-113, si vis me flere dolendum est primum ipsi tibi"
+  },
+  {
+   "id": "w51-turni-di-parola",
+   "doi": "10.1073/pnas.0903616106",
+   "titolo": "Turni di parola universali (Stivers et al., PNAS 2009)"
+  },
+  {
+   "id": "w51-domande-approfondimento",
+   "doi": "10.1037/pspi0000097",
+   "titolo": "Question-asking e liking (Huang et al., J Pers Soc Psychol 2017)"
+  },
+  {
+   "id": "w51-tacito-laudantes",
+   "doi": "",
+   "titolo": "Tacito, Agricola 41, pessimum inimicorum genus, laudantes"
   }
  ],
  "batches": [
@@ -1408,6 +1423,440 @@
         "Fagli raccontare solo quel momento, senza abbellire."
        ],
        "note": "Per l'uso in conversazione. La domanda finale è applicazione mia. Limite: la frase riguarda la tragedia, non ogni tipo di discorso."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-w51",
+   "from": "2026-12-14",
+   "papers": [
+    {
+     "id": "w51-turni-di-parola",
+     "chapter": "In tutte le lingue si risponde in fretta, e una pausa lunga significa qualcosa",
+     "author": "Stivers, Enfield, Brown, Englert, Hayashi, Heinemann, Hoymann, Rossano, de Ruiter, Yoon, Levinson · PNAS, 2009",
+     "confidence": 1,
+     "transcript": "",
+     "summary": "In 10 lingue di 5 continenti chi risponde a una domanda sì/no lo fa quasi sempre sul filo, con scarto più frequente di 0 ms e media tra lingue di 208 ms. Le differenze tra culture sono piccole tarature, e i ritardi hanno un significato: una risposta lenta, un 'no' o una risposta senza cenno del capo arrivano più tardi di un 'sì' accompagnato da un cenno.",
+     "images": [
+      {
+       "title": "Le altalene che non si toccano",
+       "text": "Due persone su due altalene vicine: quando una scende l'altra sale, senza mai scontrarsi e senza fermarsi a metà. Codifica che in tutte le lingue si evitano sia la sovrapposizione sia il silenzio tra un turno e l'altro."
+      },
+      {
+       "title": "Il cronometro con il 208 tatuato",
+       "text": "Un cronometro gigante da cucina con il numero 208 scolpito sul quadrante, che ticchetta un decimo di secondo e poco più. Codifica che la media tra le 10 lingue è +208 millisecondi."
+      },
+      {
+       "title": "Il danese col miele e il giapponese col fulmine",
+       "text": "Un danese che versa miele denso da un barattolo (469) e un giapponese che lancia un fulmine di carta (7) dallo stesso balcone. Codifica che i tempi medi vanno da +469 ms in danese a +7 ms in giapponese."
+      },
+      {
+       "title": "Il cenno del capo con il turbo",
+       "text": "Un testa di cane da cruscotto che annuisce con un razzo attaccato dietro, e accanto uno che aspetta a bocca aperta. Codifica che la risposta con un cenno visibile arriva prima, circa 87 ms in meno nel modello."
+      },
+      {
+       "title": "Il sì acqua e il no colla",
+       "text": "Dal rubinetto esce un 'sì' trasparente che scorre via subito, dall'altro esce un 'no' di colla vinilica che cola lenta. Codifica che le conferme arrivano più in fretta delle disconferme, circa 207 ms in meno nel modello."
+      },
+      {
+       "title": "Gli occhi fari",
+       "text": "Una persona con due fari al posto degli occhi puntati addosso a un'altra, che risponde di scatto con la voce a razzo. Codifica che se chi domanda ti guarda rispondi più in fretta, circa 69 ms in meno."
+      }
+     ],
+     "phrases": [
+      "Una pausa non è vuota. In ogni lingua, chi esita sta dicendo qualcosa prima ancora di aprire bocca.",
+      "Un sì arriva in fretta. Un no si fa aspettare. Il ritardo è già mezza risposta.",
+      "Prima di giudicare una pausa, misura il tempo di quella persona. Un danese e un giapponese non fanno lo stesso silenzio.",
+      "Se un sì arriva lento e senza cenno del capo, non è un sì pieno. Chiedi meglio.",
+      "Non riempire la pausa. Chi sta decidendo come dirti di no ti sta dando un'informazione."
+     ],
+     "quotes": [
+      "a general avoidance of overlapping talk and a minimization of silence between conversational turns (Stivers et al., 2009, abstract)",
+      "delays implying problems with the prior utterance (Stivers et al., 2009)"
+     ],
+     "deep": [
+      {
+       "title": "Che cosa hanno chiesto di capire",
+       "text": "Gli antropologi avevano scritto che il tempo dei turni di parola cambia moltissimo da cultura a cultura: popoli dal silenzio lungo e popoli che si sovrappongono. Stivers e colleghi hanno testato questa idea contro l'ipotesi opposta: un sistema universale, con risposte che si concentrano attorno a zero e con silenzio e sovrapposizione ridotti al minimo."
+      },
+      {
+       "title": "Il disegno dello studio",
+       "text": "10 lingue di 5 continenti: inglese, danese, olandese, italiano, giapponese, coreano, lao, tzeltal, yélî-dnye e ‡ākhoe hai‖om. 101 conversazioni informali e spontanee, filmate, con da 2 a 6 persone. Ogni gruppo di ricerca ha individuato 350 domande consecutive in 5-17 interazioni, ma sono state analizzate solo le domande sì/no, che hanno un insieme di risposte piccolo e chiuso."
+      },
+      {
+       "title": "Come si misura il tempo",
+       "text": "Il tempo di risposta è dalla fine del turno della domanda all'inizio del turno della risposta. Un valore negativo indica sovrapposizione. Le misure sono state fatte a passi di 10 ms con il programma ELAN e poi arrotondate a 100 ms. Ogni risposta è stata codificata per tipo (risposta o non risposta, conferma o disconferma, con o senza componente visibile come un cenno, sguardo di chi chiede)."
+      },
+      {
+       "title": "Risultato centrale: un tempo comune",
+       "text": "In tutte le 10 lingue la distribuzione ha un solo picco e la moda complessiva è 0 ms. Le mode di ogni lingua stanno tra 0 e +200 ms, la mediana tra le lingue è +100 ms, la media è +208 ms. Le medie delle singole lingue cadono entro circa 250 ms dalla media generale: danese il più lento a +469 ms, giapponese il più veloce a +7 ms, italiano +310 ms. Solo il 17% delle risposte italiane si sovrappone alla domanda."
+      },
+      {
+       "title": "Quello che rallenta e quello che accelera",
+       "text": "Nel modello a più livelli (in ms): non risposta +132, conferma -207, componente visibile -87, richiesta di informazione +129, sguardo di chi chiede -69. Quindi risposte vere, conferme, cenni del capo e sguardo accelerano. Disconferme, non risposte e domande che chiedono un'informazione rallentano. Le risposte sono più rapide delle non risposte in tutte le lingue; le conferme sono più rapide delle disconferme in tutte le lingue (significativo in 7 su 10)."
+      },
+      {
+       "title": "Perché il ritardo conta",
+       "text": "Gli autori sostengono che se il tempo bersaglio è così preciso, chi se ne scosta comunica qualcosa. Parlano di ritardi che segnalano un problema con l'enunciato precedente, per esempio perché la risposta è un rifiuto. E scrivono che i parlanti diventano ipersensibili alle variazioni di tempo di 100 ms o meno. Per questo, secondo loro, i ritmi diversi delle culture sembrano molto più grandi di quello che sono: una piccola differenza di taratura sembra una differenza di carattere."
+      },
+      {
+       "title": "Che cosa non spiega la differenza tra lingue",
+       "text": "Né l'ordine delle parole né il modo in cui una lingua segnala la domanda spiegano le differenze di tempo. Neppure la famiglia linguistica: olandese, inglese e danese non si raggruppano. La spiegazione resta aperta."
+      },
+      {
+       "title": "Il valore pratico (applicazione mia)",
+       "text": "Primo, conosci il tempo base di chi hai davanti prima di leggere i suoi ritardi: la media danese è di quasi mezzo secondo. Secondo, un ritardo rispetto alla sua stessa velocità, accompagnato da assenza di cenno e da sguardo che si abbassa, è più probabile un 'no' o un problema che un 'sì'. Terzo, evita di tappare la pausa: potresti coprire l'unica informazione onesta."
+      },
+      {
+       "title": "Limiti dello studio",
+       "text": "Solo domande sì/no in conversazioni informali, esclusi i contesti istituzionali. Lo sguardo di chi chiede è significativo solo in 5 lingue su 10, in danese la tendenza è opposta e non significativa. Molti effetti sono significativi in 7 lingue su 10. Alcuni partecipanti facevano altro mentre parlavano, per esempio mangiavano. Sono medie su gruppi: non dicono cosa pensa il singolo."
+      }
+     ],
+     "tools": [
+      {
+       "title": "Misura il tempo base prima di leggere le pause",
+       "when": "Nei primi minuti di una conversazione con qualcuno che non conosci bene, prima di dare un significato ai suoi silenzi.",
+       "steps": [
+        "Fai 3-4 domande facili con risposta sì/no e nota quanto ci mette a rispondere, senza dirlo.",
+        "Segnati se risponde subito, con una breve esitazione, o dopo una pausa chiara: quello è il suo tempo normale.",
+        "Quando fai la domanda che conta, confronta il suo tempo con il suo tempo normale e non con il tuo.",
+        "Se è molto più lento della sua norma, tratta la risposta come incerta e chiedi di spiegare meglio."
+       ],
+       "note": "Si basa su: le medie tra lingue vanno da +7 ms a +469 ms, quindi la lentezza va letta rispetto alla persona. Applicazione mia. Limite: sono medie di gruppo, non regole per il singolo."
+      },
+      {
+       "title": "Il sì lento e senza cenno non è un sì pieno",
+       "when": "Quando chiedi un accordo o una scelta e la risposta sembra sì ma suona esitante.",
+       "steps": [
+        "Guarda tre segnali insieme: tempo (più lento della sua norma), niente cenno del capo, voce che resta sola.",
+        "Se ne vedi due o tre, non chiudere il punto con 'perfetto, allora siamo d'accordo'.",
+        "Dì una frase aperta: 'Mi sembra che qualcosa non ti convinca del tutto, cosa cambieresti?'",
+        "Poi aspetta in silenzio senza rispondere al posto suo."
+       ],
+       "note": "Si basa su: conferme più rapide (-207 ms) e con componente visibile (-87 ms), disconferme e non risposte più lente. È una mia applicazione e non un test fatto dagli autori. Limite: un singolo ritardo può avere cento motivi, è solo un indizio."
+      },
+      {
+       "title": "Domanda guardando, silenzio contato",
+       "when": "Quando vuoi una risposta sincera a una domanda diretta o vuoi dare spazio a una persona che sta decidendo.",
+       "steps": [
+        "Fai la domanda guardando la persona: nello studio lo sguardo accorcia la risposta di circa 69 ms.",
+        "Chiudi la frase e fermati davvero, senza aggiungere 'o magari...'.",
+        "Conta mentalmente fino a 3 senza muoverti, senza tapparle la pausa.",
+        "Se la risposta arriva dopo la pausa, trattala come più ponderata, non come rifiuto; se non arriva, riformula la domanda in modo più facile."
+       ],
+       "note": "Si basa su: sguardo di chi chiede e risposte più rapide, con effetto significativo solo in 5 lingue su 10. Il conteggio fino a 3 è applicazione mia. Limite: in danese la tendenza dello sguardo era opposta e non significativa."
+      }
+     ],
+     "concepts": [],
+     "data": [
+      "Stivers T. et al., PNAS 2009, 106(26), 10587-10592. DOI 10.1073/pnas.0903616106 (PMC2705608)",
+      "10 lingue, 101 conversazioni informali filmate, 350 domande consecutive per gruppo di ricerca, solo domande sì/no",
+      "Moda 0 ms, mediana tra lingue +100 ms, media +208 ms. Danese +469, italiano +310, giapponese +7",
+      "Modello (ms): non risposta +132, conferma -207, componente visibile -87, richiesta di informazione +129, sguardo -69"
+     ],
+     "unclear": [],
+     "questions": [
+      {
+       "q": "Cosa rappresenta l'immagine delle altalene che non si toccano?",
+       "ideal": "Che in tutte le lingue studiate si evita sia la sovrapposizione sia il silenzio tra un turno di parola e l'altro."
+      },
+      {
+       "q": "Cosa rappresenta il cronometro con il 208 tatuato?",
+       "ideal": "La media dei tempi di risposta tra le 10 lingue: +208 millisecondi, circa un quinto di secondo."
+      },
+      {
+       "q": "Spiega con parole tue cosa significa una risposta che arriva più lenta del solito a una domanda sì/no.",
+       "ideal": "È un segnale: nello studio non risposte, disconferme e risposte senza cenno arrivano più tardi, e gli autori parlano di ritardi che segnalano un problema con l'enunciato precedente. Va letto rispetto al tempo normale della persona."
+      },
+      {
+       "q": "Qual è lo strumento pratico per non sbagliare a leggere una pausa?",
+       "ideal": "Misurare prima il tempo base della persona con domande facili, e poi confrontare la sua risposta importante con quel tempo, guardando anche cenno e voce."
+      },
+      {
+       "q": "Quali sono i limiti dello studio?",
+       "ideal": "Solo domande sì/no in conversazioni informali, sguardo significativo solo in 5 lingue su 10, molti effetti in 7 su 10, medie di gruppo che non dicono cosa pensa il singolo."
+      }
+     ]
+    },
+    {
+     "id": "w51-domande-approfondimento",
+     "chapter": "Chi fa più domande piace di più, soprattutto le domande di approfondimento",
+     "author": "Huang, Yeomans, Brooks, Minson, Gino · Journal of Personality and Social Psychology, 2017",
+     "confidence": 1,
+     "transcript": "",
+     "summary": "Nelle conversazioni dal vivo chi fa più domande, in particolare domande che riprendono quello che l'altro ha appena detto, piace di più al suo interlocutore, perché sembra più responsivo. Nello speed-dating il tasso di domande di approfondimento prevedeva il sì a un secondo appuntamento, e le persone non si aspettano che le domande facciano piacere.",
+     "images": [
+      {
+       "title": "La spugna con l'ago",
+       "text": "Una persona regge una spugna gigante che assorbe ogni parola dell'altro e poi gocciola una domanda sul punto esatto che ha toccato. Codifica la domanda di approfondimento: riprende quello che l'altro ha appena detto."
+      },
+      {
+       "title": "La porta girevole che cambia stanza",
+       "text": "Una porta girevole che a ogni giro sposta la conversazione in una stanza diversa, con la stessa faccia stupita dell'altro. Codifica le domande di cambio argomento totale, che abbassano la responsività percepita."
+      },
+      {
+       "title": "Lo specchio che rimbalza la palla",
+       "text": "Uno specchio gigante rimanda una pallina tale e quale: 'Tu come stai?' 'E tu?'. Codifica le domande speculari, quelle che ripetono la domanda che ti hanno appena fatto."
+      },
+      {
+       "title": "Il 40 sul cappello",
+       "text": "Un cappello a cilindro con scritto 40 da cui escono domande di approfondimento a nastro. Codifica che circa il 40,5% delle domande nelle conversazioni dello studio erano di approfondimento."
+      },
+      {
+       "title": "Il saluto di cartone con il 9",
+       "text": "Un cartello gigante 'almeno 9 domande' appeso alla gola di un fenicottero, davanti a un cartello 'al massimo 4'. Codifica l'istruzione dell'esperimento: chiedere almeno 9 o al massimo 4 domande in 15 minuti."
+      },
+      {
+       "title": "Il secondo caffè prenotato",
+       "text": "Due tazzine da caffè e un biglietto d'invito 'secondo appuntamento' che spunta dalla tazzina di chi ha fatto più domande di approfondimento. Codifica che nello speed-dating il tasso di domande di approfondimento prevedeva il sì al secondo appuntamento."
+      }
+     ],
+     "phrases": [
+      "Vuoi piacere? Non parlare di più. Chiedi meglio: riprendi l'ultima cosa che ha detto e vai lì.",
+      "Il cambio di argomento a freddo sembra curiosità, ma l'altro sente che non ha ascoltato.",
+      "Le domande di approfondimento dicono 'ti ho ascoltato' meglio di qualunque complimento.",
+      "Nessuno si aspetta che le domande facciano piacere. Per questo chi le fa parte in vantaggio.",
+      "Prima domanda: quella dell'altro rimbalzata sulla sua stessa frase. Seconda: quella che sale un gradino."
+     ],
+     "quotes": [],
+     "deep": [
+      {
+       "title": "La domanda di ricerca",
+       "text": "Gli autori isolano un comportamento poco studiato, il fare domande, e chiedono se chi ne fa di più piaccia di più. Introducono un'idea chiave: la responsività, cioè l'insieme di ascolto, comprensione, validazione e cura che l'altro percepisce (Reis e Shaver, 1988)."
+      },
+      {
+       "title": "Studio 1: 15 minuti di chat",
+       "text": "199 coppie (398 persone) dopo le esclusioni, conversazione scritta anonima di 15 minuti per conoscersi. Un partner per coppia aveva l'istruzione di fare almeno 9 domande o al massimo 4, senza che l'altro lo sapesse. Chi era nella condizione 'molte' ne ha fatte 10,23 contro 4,34. Il partner non istruito ha dato più simpatia: 5,79 contro 5,31 (d = 0,35, p = 0,014)."
+      },
+      {
+       "title": "Studio 2: istruzioni a entrambi e osservatori",
+       "text": "Nello studio 2A, 169 coppie online con entrambi i partner assegnati a caso a molte o poche domande: più domande, più simpatia (6,02 contro 5,79, d = 0,27). Nello studio 2B 612 osservatori hanno letto le trascrizioni: chi chiede molto non piaceva di più a loro, quindi l'effetto sta nell'essere destinatari delle domande, non nell'apparire curiosi da fuori."
+      },
+      {
+       "title": "Il meccanismo: la responsività",
+       "text": "Chi faceva più domande veniva valutato più responsivo (4,68 contro 4,37 nello studio 1), e la responsività spiegava l'effetto sulla simpatia: effetto indiretto standardizzato 0,12, intervallo di confidenza [0,01; 0,25]. Gli effetti sono piccoli ma coerenti."
+      },
+      {
+       "title": "I tipi di domanda",
+       "text": "Sei codificatori hanno etichettato 368 trascrizioni. Domande di approfondimento 40,51%, cambio argomento totale 27,55%, speculari 19,03%, introduttive 5,52%, parziali 5,48%, retoriche 1,91% (le ultime due escluse per rarità e bassa affidabilità). Il tasso di approfondimento prevede più responsività e simpatia; il cambio totale prevede meno responsività. Chi era nella condizione 'molte' faceva il 41,5% di approfondimenti contro il 28,0%."
+      },
+      {
+       "title": "Studio 3: lo speed-dating",
+       "text": "110 persone in tre sessioni, appuntamenti da 4 minuti, 1.961 osservazioni complete. Un classificatore addestrato su 4.209 turni (accuratezza 86,97%) ha contato le domande di approfondimento: 4,51 per appuntamento in media. Il 46,81% degli appuntamenti si è chiuso con un sì al secondo. Il tasso di approfondimento prevedeva il sì, le altre domande no. Gli autori stimano che una differenza di 8% nel tasso corrisponda a circa un secondo appuntamento in più ogni 20."
+      },
+      {
+       "title": "La sorpresa: non ce lo aspettiamo",
+       "text": "Chi chiede molto non prevedeva di piacere di più: la simpatia prevista era 5,27 contro 5,19, nessuna differenza, mentre la simpatia reale era diversa. Gli autori ipotizzano che sottovalutiamo i benefici o sovrastimiamo i costi, come sembrare incompetenti o invadenti, e parlano di un possibile errore di troncamento nel simulare la conversazione."
+      },
+      {
+       "title": "Limiti dello studio",
+       "text": "Le istruzioni sono esterne, mentre le domande spontanee sono scelte da chi le fa; lo speed-dating è correlazionale. La relazione potrebbe non essere lineare: troppe domande senza raccontare di sé potrebbero far piacere meno, e i casi estremi non sono testati. Domande scortesi o imbarazzanti potrebbero far calare la simpatia, e in contesti competitivi la dinamica potrebbe cambiare."
+      }
+     ],
+     "tools": [
+      {
+       "title": "La domanda di approfondimento in tre mosse",
+       "when": "In ogni conversazione dove vuoi lasciare una buona impressione o far aprire l'altro: cena, incontro, coaching.",
+       "steps": [
+        "Ascolta l'ultima frase dell'altro e scegli una parola che porta carica (un'emozione, un fatto, un nome).",
+        "Riprendi quella parola nella domanda: 'Hai detto che è stata una settimana pesante, cosa l'ha resa tale?'",
+        "Aspetta la risposta senza passare subito al tuo racconto.",
+        "Dopo la risposta, fai un secondo approfondimento sullo stesso punto, solo allora cambia argomento."
+       ],
+       "note": "Si basa su: il tasso di domande di approfondimento prevede più responsività e più simpatia, il cambio totale di argomento no (Huang et al., 2017). Limite: effetti piccoli e valutati in chat e speed-dating, non in ogni contesto."
+      },
+      {
+       "title": "Evita il cambio di argomento a freddo",
+       "when": "Quando noti che ti scappa una domanda tipo 'Ma tu, che lavoro fai?' subito dopo che l'altro ha raccontato qualcosa di personale.",
+       "steps": [
+        "Riconosci l'impulso di cambiare tema perché non sai che dire.",
+        "Torna indietro di una frase: cosa ha appena raccontato che ti incuriosisce davvero?",
+        "Trasformala in una domanda diretta su quel punto.",
+        "Il cambio di tema fallo solo con un ponte: 'A proposito di questo, mi viene in mente...'."
+       ],
+       "note": "Si basa su: le domande di cambio totale prevedono meno responsività. Il ponte è applicazione mia. Limite: nei primi secondi di un incontro le domande introduttive sono normali e non sono dannose nello studio."
+      },
+      {
+       "title": "Allenare la domanda: l'esercizio dei 9 e dei 4",
+       "when": "Per allenarti da coach, o con i clienti, a vedere quanto cambia la qualità di una conversazione.",
+       "steps": [
+        "In una conversazione di 15 minuti con una persona tollerante, fai l'esperimento di fare almeno 9 domande, di cui metà di approfondimento.",
+        "Alla fine chiedi all'altro com'è andata e quanto si è sentito ascoltato, su una scala da 1 a 7 scelta da te.",
+        "In una conversazione simile, con un'altra persona o la stessa un altro giorno, fanne pochissime (4 o meno) e rifai la stessa domanda finale.",
+        "Confronta le due medie e annota quali domande hanno dato il tasso più alto."
+       ],
+       "note": "Si basa su: il disegno dello studio 1 (almeno 9 contro al massimo 4 domande in 15 minuti). L'esercizio da fare dal vivo è applicazione mia. Limite: due conversazioni sono un esempio, non una prova."
+      }
+     ],
+     "concepts": [],
+     "data": [
+      "Huang K., Yeomans M., Brooks A.W., Minson J., Gino F., J Pers Soc Psychol 2017, 113(3), 430-452. DOI 10.1037/pspi0000097 (PMID 28447835)",
+      "Studio 1: 199 coppie, 15 minuti di chat. Liking 5,79 contro 5,31 su 7 (d = 0,35, p = 0,014). Responsività 4,68 contro 4,37",
+      "Tipi di domanda: approfondimento 40,51%, cambio totale 27,55%, speculari 19,03%, introduttive 5,52%",
+      "Studio 3, speed-dating: 110 persone, 1.961 osservazioni, 4,51 domande di approfondimento per appuntamento, 46,81% di secondi appuntamenti"
+     ],
+     "unclear": [],
+     "questions": [
+      {
+       "q": "Cosa rappresenta la spugna con l'ago?",
+       "ideal": "La domanda di approfondimento: riprende quello che l'altro ha appena detto e va su quel punto."
+      },
+      {
+       "q": "Cosa rappresenta la porta girevole che cambia stanza?",
+       "ideal": "Le domande di cambio argomento totale, che nello studio prevedono meno responsività percepita."
+      },
+      {
+       "q": "Spiega con parole tue perché fare più domande aumenta la simpatia.",
+       "ideal": "Perché chi fa domande, soprattutto di approfondimento, appare più responsivo: ascolta, capisce, valida e ha cura. Nello studio la responsività spiegava l'effetto sulla simpatia."
+      },
+      {
+       "q": "Qual è lo strumento pratico per fare una buona domanda di approfondimento?",
+       "ideal": "Prendere una parola carica dell'ultima frase dell'altro, usarla nella domanda, aspettare la risposta e fare un secondo approfondimento sullo stesso punto prima di cambiare tema."
+      },
+      {
+       "q": "Quali sono i limiti dello studio?",
+       "ideal": "Le istruzioni sono esterne, lo speed-dating è correlazionale, la relazione potrebbe non essere lineare, le domande scortesi potrebbero far calare la simpatia, e i contesti competitivi non sono testati."
+      }
+     ]
+    },
+    {
+     "id": "w51-tacito-laudantes",
+     "chapter": "Il peggior genere di nemici sono quelli che ti lodano",
+     "author": "Tacito, Agricola, capitolo 41",
+     "confidence": 1,
+     "transcript": "",
+     "summary": "Tacito, spiegando perché il suocero Agricola era in pericolo sotto Domiziano, elenca tre cause: un principe ostile alle virtù, la gloria stessa dell'uomo e 'il peggior genere di nemici, quelli che lodano'. Serve a leggere le persone: una lode eccessiva non è sempre un favore, e a volte è l'arma di chi ti vuole esporre.",
+     "images": [
+      {
+       "title": "Il coro che applaude con i coltelli",
+       "text": "Un coro di persone in abito da gala applaude con entusiasmo mentre dietro la schiena stringe dei cucchiai da minestra appuntiti. Codifica pessimum inimicorum genus, laudantes."
+      },
+      {
+       "title": "La corona di alloro che pesa",
+       "text": "Un uomo schiacciato al suolo da una corona d'alloro di dieci metri che le persone intorno continuano ad aggiungere. Codifica che la gloria stessa è un pericolo (gloria viri)."
+      },
+      {
+       "title": "L'imperatore che odia i vasi",
+       "text": "Un imperatore tondo con la tunica viola prende a calci ogni vaso con scritto 'virtù' che trova per strada. Codifica infensus virtutibus princeps."
+      },
+      {
+       "title": "Assolto in assenza",
+       "text": "Una sedia vuota in tribunale con una toga appoggiata, e un giudice che batte il martelletto due volte: accusato, assolto. Codifica che Agricola fu accusato e assolto in sua assenza."
+      },
+      {
+       "title": "La lode che gonfia il pallone",
+       "text": "Un pallone che porta scritto il nome 'Agricola' viene gonfiato da cento bocche con un soffio sempre più forte. Codifica che la lode eccessiva espone e fa crescere il pericolo, mia lettura."
+      }
+     ],
+     "phrases": [
+      "Tacito lo scrisse duemila anni fa: pessimum inimicorum genus, laudantes. Il peggior genere di nemici è quello che ti applaude.",
+      "Se ti lodano più di quanto hai fatto, chiediti cosa ci guadagnano.",
+      "Il complimento esagerato è un'informazione: guarda chi lo fa e davanti a chi.",
+      "Non tutti i nemici si vedono. Alcuni ti fanno solo i complimenti.",
+      "Quando una lode ti mette in vetrina senza che tu l'abbia chiesto, qualcuno ci sta lavorando."
+     ],
+     "quotes": [
+      "Causa periculi non crimen ullum aut querela laesi cuiusquam, sed infensus virtutibus princeps et gloria viri ac pessimum inimicorum genus, laudantes. (Tacito, Agricola 41)",
+      "La causa del pericolo non era un crimine né il lamento di qualcuno offeso, ma un principe ostile alle virtù, la gloria dell'uomo e il peggior genere di nemici, quelli che lodano. (Tacito, Agricola 41, traduzione mia)"
+     ],
+     "deep": [
+      {
+       "title": "Chi è Tacito e che opera è",
+       "text": "Publio Cornelio Tacito, storico romano, scrisse l'Agricola intorno al 98 d.C. come biografia del suocero Gneo Giulio Agricola, governatore della Britannia. Il capitolo 41 racconta il periodo dopo il suo ritorno dalla provincia, sotto il principe Domiziano."
+      },
+      {
+       "title": "Il contesto del capitolo",
+       "text": "Nel capitolo 40 Agricola è ancora governatore della Britannia. Nel capitolo 41 Tacito scrive che in quei giorni Agricola fu spesso accusato presso Domiziano in sua assenza e in sua assenza fu assolto. Poi spiega la causa del pericolo."
+      },
+      {
+       "title": "La frase: le tre cause",
+       "text": "Il testo dice: causa periculi non crimen ullum aut querela laesi cuiusquam, sed infensus virtutibus princeps et gloria viri ac pessimum inimicorum genus, laudantes. Tacito nega due cause ordinarie, un reato e il lamento di un danneggiato, e ne elenca tre vere: un imperatore ostile alle virtù, la gloria di Agricola e i 'laudantes', cioè chi loda."
+      },
+      {
+       "title": "Che cosa significa laudantes",
+       "text": "Il participio 'laudantes' indica chi loda, e la frase li definisce 'il peggior genere di nemici'. Tacito non spiega in questa frase come la lode diventi un'arma. La lettura più naturale, e mia, è che la lode esagerata esponga l'uomo, aumenti l'invidia del potente e nasconda un'intenzione ostile."
+      },
+      {
+       "title": "Uso moderno: leggere la lode",
+       "text": "Per un coach di comunicazione è una regola da tenere sempre accesa: la lode non è per forza un favore. Guarda tre cose, chi loda, davanti a chi, e cosa ci guadagna. Un complimento pubblico e smisurato, rivolto a qualcuno che non l'ha chiesto, può servire a metterlo in vetrina o a farlo sembrare una minaccia."
+      },
+      {
+       "title": "Uso moderno: dare lode senza fare male",
+       "text": "Vale anche al contrario: se lodi qualcuno davanti a un capo o a un gruppo, pensa a come suona per chi ascolta. Lodare un collega al punto da farlo apparire rivale rischia di fargli più male che bene. Applicazione mia."
+      },
+      {
+       "title": "Equivoci comuni",
+       "text": "Non dice che ogni lode è sospetta, né che i lodatori siano tutti ipocriti. Parla di un caso storico preciso, la corte di Domiziano, e di un uomo la cui gloria è, per Tacito, una delle cause del pericolo. La frase è un'osservazione di Tacito su quel caso, non una massima universale."
+      },
+      {
+       "title": "Verifica del testo",
+       "text": "Testo latino e traduzione inglese verificati su Sacred Texts (sezione Classics), che riporta l'Agricola in latino e inglese. Nella pagina il capitolo 41 è un unico paragrafo e la frase sta alla fine del primo periodo dopo il racconto delle accuse. La traduzione italiana è mia."
+      }
+     ],
+     "tools": [
+      {
+       "title": "Le tre domande sulla lode",
+       "when": "Quando ricevi un complimento molto forte o inatteso, in pubblico o da qualcuno che non ti ha mai lodato prima.",
+       "steps": [
+        "Chiediti chi sta lodando e che rapporto ha con te: l'ultimo mese l'ha fatto con sincerità o solo ora?",
+        "Chiediti davanti a chi: chi ascolta, e cosa cambia per te se lo sente?",
+        "Chiediti cosa ci guadagna chi loda: attenzione, un favore, una scusa per metterti in vetrina.",
+        "Ringrazia in modo breve e normale, senza gonfiarti né abbassarti, e aspetta: i fatti dopo il complimento sono l'informazione vera."
+       ],
+       "note": "Si basa su: la frase di Tacito sul genere peggiore di nemici. È una mia applicazione di lettura delle situazioni: non va applicata a ogni complimento. Limite: la maggior parte dei complimenti è sincera."
+      },
+      {
+       "title": "Formula da tenere pronta: pessimum inimicorum genus, laudantes",
+       "when": "In una conversazione con amici o colleghi, quando parli di adulatori, di consensi troppo comodi o di cortigiani.",
+       "steps": [
+        "Dillo in latino a metà frase: 'pessimum inimicorum genus, laudantes'.",
+        "Traduci subito: 'il peggior genere di nemici, quelli che ti lodano'.",
+        "Aggiungi il contesto: 'Tacito, nell'Agricola, parlando del pericolo del suocero sotto Domiziano'.",
+        "Chiudi con una domanda: 'Quando qualcuno ti loda troppo, tu cosa guardi?'."
+       ],
+       "note": "Si basa su: Agricola 41, testo verificato. Modalità d'uso mia. Limite: è un'osservazione su un caso storico, non una regola universale."
+      },
+      {
+       "title": "Lode che non mette in vetrina",
+       "when": "Quando devi lodare qualcuno davanti a un gruppo, un capo o altri che lo osservano.",
+       "steps": [
+        "Loda un comportamento specifico e concreto, non la persona come eroe.",
+        "Dillo in privato se pensi che davanti agli altri possa creargli invidia o pressione.",
+        "Se è pubblica, includi anche il lavoro di altri, così non diventa una gara.",
+        "Controlla la reazione: se la persona si irrigidisce, il tono era troppo alto."
+       ],
+       "note": "Si basa su: la lettura di Tacito secondo cui la lode può esporre. È applicazione mia, non una conclusione del testo. Limite: dipende molto dal contesto e dalla persona."
+      }
+     ],
+     "concepts": [],
+     "data": [
+      "Tacito, Agricola 41. Latino e inglese verificati su Sacred Texts (sacred-texts.com/cla/tac/ag01040.htm)",
+      "Frase in latino: sed infensus virtutibus princeps et gloria viri ac pessimum inimicorum genus, laudantes",
+      "Traduzione inglese della fonte: 'that worst class of enemies, the men who praise'. Traduzione italiana mia"
+     ],
+     "unclear": [],
+     "questions": [
+      {
+       "q": "Cosa rappresenta l'immagine del coro che applaude con i cucchiai appuntiti?",
+       "ideal": "La frase pessimum inimicorum genus, laudantes: il peggior genere di nemici è quello che loda."
+      },
+      {
+       "q": "Quali sono le tre cause del pericolo di Agricola secondo Tacito?",
+       "ideal": "Un principe ostile alle virtù, la gloria dell'uomo e il peggior genere di nemici, quelli che lodano."
+      },
+      {
+       "q": "Spiega con parole tue cosa vuol dire che chi loda può essere un nemico.",
+       "ideal": "Che una lode esagerata o interessata può mettere in vetrina l'altro, attirargli invidia o servire un'intenzione ostile. È una lettura mia, Tacito dà solo la definizione nella frase."
+      },
+      {
+       "q": "Qual è lo strumento pratico per leggere un complimento forte?",
+       "ideal": "Le tre domande: chi loda, davanti a chi, e cosa ci guadagna. Poi osservare i fatti dopo il complimento."
+      },
+      {
+       "q": "Dimmi la frase in latino e a cosa serve.",
+       "ideal": "Pessimum inimicorum genus, laudantes: serve a ricordare che la lode può essere un'arma e a leggere con attenzione chi ti applaude."
       }
      ]
     }

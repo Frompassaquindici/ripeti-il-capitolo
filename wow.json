@@ -1,5 +1,5 @@
 {
- "v": 6,
+ "v": 7,
  "cards": [
   {
    "id": "wow-cieco-che-vede",
@@ -270,6 +270,54 @@
    ],
    "warn": "Sono medie su gruppi di ascoltatori, non un rilevatore per il singolo: nello studio 1 si sbaglia più di 4 volte su 10. Le risate venivano da telefonate di 27 persone con partner da meno di un anno, e le 8 dello studio 2 erano le più riconoscibili, quindi le differenze di tono sono più nette del normale. Il gioco con i vocali è una mia idea, non testata.",
    "src": "Farley SD, Carson D, Hughes SM. Just seconds of laughter reveals relationship status. J Nonverbal Behav 2022, https://doi.org/10.1007/s10919-022-00406-5"
+  },
+  {
+   "id": "wow-stretta-mano-naso",
+   "kind": "trucco",
+   "title": "Dopo una stretta di mano, la gente si annusa la mano. Senza accorgersene.",
+   "say": "Dopo una stretta di mano, in media, la gente si porta la mano al naso più del solito. Controlliamo se lui è nella media.",
+   "scene": "A una cena o a una festa, prima di una stretta di mano tra due persone dello stesso sesso (che non si conoscono bene), dici a un amico: 'Guarda cosa fa quello adesso'. Poi, senza farti notare, osservate insieme se, nel giro di una ventina di secondi, la mano che ha stretto va vicino al naso. Racconti lo studio solo dopo, senza dire chi guardi.",
+   "steps": [
+    "Scegli un momento in cui due persone dello stesso sesso si stringono la mano, per esempio all'arrivo di un amico di un amico.",
+    "Tieni d'occhio la persona che ha appena stretto la mano, senza fissarla.",
+    "Conta quanti secondi passano prima che porti la mano vicino al naso o al viso: nello studio il ritardo medio era di circa 25 secondi.",
+    "Dopo, racconta che nello studio chi si era appena stretto la mano con una persona dello stesso sesso annusava la mano di più, e che chi non l'aveva stretta no."
+   ],
+   "why": "Frumin e colleghi sostengono che la stretta di mano potrebbe servire a campionare segnali chimici dell'altro, e che l'annusata alla propria mano sarebbe un modo inconsapevole di farlo. Hanno misurato che il tempo con la mano vicino al naso cresce dopo una stretta di mano, soprattutto con la mano che ha stretto se è con una persona dello stesso sesso, e con la mano libera se è con una persona di sesso opposto. È un'interpretazione degli autori, non una prova del meccanismo.",
+   "facts": [
+    "Frumin et al., eLife 2015: 153 persone analizzate, 80 con stretta di mano e 73 senza, riprese di nascosto con una telecamera.",
+    "Prima del saluto, il 55,55% delle persone si era toccato il naso almeno una volta, e le mani stavano vicino al naso circa il 22% del tempo.",
+    "Dopo la stretta tra persone dello stesso sesso, il tempo vicino al naso con la mano che aveva stretto è aumentato del 135,99%; con persone di sesso opposto, con l'altra mano, del 139,24%.",
+    "Nel campione di 10 persone, squalene, acido esadecanoico e geranilacetone sono passati con la stretta in 10 casi su 10, ma gli autori precisano che non implica che siano segnali sociali."
+   ],
+   "warn": "Non è un test per il singolo: sono medie su 153 persone, in un laboratorio, con un campione giovane. Nello studio gran parte delle annusate avveniva dopo che lo sperimentatore se ne andava, e il campione era piccolo. L'orientamento sessuale non è stato registrato. Il meccanismo è un'ipotesi degli autori. Non funziona con persone che non stringono la mano, e a volte ti vedi solo qualcuno che si gratta il naso.",
+   "src": [
+    "Frumin I. et al., A social chemosignaling function for human handshaking, eLife 2015;4:e05154. DOI 10.7554/eLife.05154 (PMC4345842)"
+   ]
+  },
+  {
+   "id": "wow-camminare-sul-fuoco",
+   "kind": "storia",
+   "title": "Quando un amico cammina sulle braci, il tuo cuore batte come il suo",
+   "say": "In un villaggio spagnolo camminano sulle braci a 677 gradi, e il battito di chi li guarda segue uno schema simile al loro. Solo se sono parenti o amici.",
+   "scene": "Alla cena, o guardando insieme una partita o un film d'ansia, racconti la storia: 'Sai che in Spagna c'è un rito sulle braci, e hanno misurato il battito di chi guarda? Cambia solo per chi conosce chi cammina'. Poi fai notare che chi è affezionato a qualcuno che rischia, lo sente nel corpo senza toccarlo.",
+   "steps": [
+    "Apri con il dato più forte: braci a 677 gradi, un tappeto di 7 metri, camminatori a piedi nudi.",
+    "Dì che gli studiosi hanno messo una fascia cardiaca a 12 camminatori e a 9 spettatori imparentati o amici, più 17 spettatori sconosciuti.",
+    "Racconta il risultato: le dinamiche del battito dei camminatori e dei loro parenti e amici condividono uno schema, quelle degli sconosciuti meno.",
+    "Chiudi con la frase: 'Non serve toccarsi. Basta conoscersi'."
+   ],
+   "why": "Konvalinka e colleghi hanno misurato le variazioni del battito cardiaco ogni 5 secondi e hanno confrontato l'andamento tra coppie di persone. Trovano dinamiche condivise nelle coppie imparentate o legate, più che in quelle di sconosciuti, senza contatto fisico. Gli autori leggono questo come un accoppiamento basato su informazione e modulato dalla vicinanza sociale.",
+   "facts": [
+    "Konvalinka et al., PNAS 2011: rito di San Pedro Manrique, un paese di 600 abitanti, il 23 giugno a mezzanotte, con braci a 677 °C in un tappeto di 7 metri.",
+    "28 persone attraversarono il fuoco, battito registrato in 12; 9 spettatori parenti o amici e 17 spettatori sconosciuti con fascia cardiaca.",
+    "Le coppie camminatore-spettatore imparentato e quelle con uno spettatore legato a un altro camminatore avevano dinamiche del battito più condivise delle coppie di sconosciuti (effetto della parentela: F(8,24) = 3,508, P < 0,008).",
+    "Gli sconosciuti mostravano una 'deriva' del battito, gli amici e i camminatori uno schema con cambi bruschi a ogni camminata."
+   ],
+   "warn": "Il campione è piccolo (12 camminatori, 9 parenti, 17 sconosciuti) e il contesto è un rito reale, quindi ci sono variabili non controllate. Gli autori non hanno misurato il respiro, che può influire sul battito, e dicono che non è chiaro se l'arousal condiviso produca l'esperienza collettiva o ne sia l'effetto. Il testo riporta in un punto 6 spettatori imparentati invece di 9. Non significa che due persone vicine abbiano sempre il cuore sincronizzato: è sincronia delle dinamiche, in un rito molto intenso.",
+   "src": [
+    "Konvalinka I. et al., Synchronized arousal between performers and related spectators in a fire-walking ritual, PNAS 2011;108(20):8514-8519. DOI 10.1073/pnas.1016955108 (PMC3100954)"
+   ]
   }
  ]
 }
