@@ -89,6 +89,21 @@
    "id": "w51-tacito-laudantes",
    "doi": "",
    "titolo": "Tacito, Agricola 41, pessimum inimicorum genus, laudantes"
+  },
+  {
+   "id": "w52-self-talk-terza-persona",
+   "doi": "10.1037/a0035173",
+   "titolo": "Self-talk in terza persona prima di un discorso (Kross et al., J Pers Soc Psychol 2014)"
+  },
+  {
+   "id": "w52-ricettivita-disaccordo",
+   "doi": "10.1016/j.obhdp.2020.03.011",
+   "titolo": "Conversational receptiveness (Yeomans et al., OBHDP 2020)"
+  },
+  {
+   "id": "w52-seneca-post-amicitiam",
+   "doi": "",
+   "titolo": "Seneca, Epistulae morales 3.2, post amicitiam credendum est, ante amicitiam iudicandum"
   }
  ],
  "batches": [
@@ -1857,6 +1872,456 @@
       {
        "q": "Dimmi la frase in latino e a cosa serve.",
        "ideal": "Pessimum inimicorum genus, laudantes: serve a ricordare che la lode può essere un'arma e a leggere con attenzione chi ti applaude."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-w52",
+   "from": "2026-12-21",
+   "papers": [
+    {
+     "id": "w52-self-talk-terza-persona",
+     "chapter": "Parlarti per nome prima di un discorso ti calma e ti fa performare meglio",
+     "author": "Kross, Bruehlman-Senecal, Park, Burson, Dougherty, Shablack, Bremner, Moser, Ayduk · Journal of Personality and Social Psychology, 2014",
+     "confidence": 1,
+     "transcript": "",
+     "summary": "Prima di una situazione sociale stressante, riflettere sulle proprie emozioni usando \"tu\" e il proprio nome al posto di \"io\" è bastato, in sei esperimenti, a far valutare l'evento come più affrontabile. Nelle prove con conversazione e discorso ha portato valutazioni migliori della performance, meno vergogna e meno rimuginio dopo.",
+     "images": [
+      {
+       "title": "Il badge gigante",
+       "text": "Sali sul palco con un badge grande come un cartellone appeso al collo, con il tuo nome scritto sopra. Prima di entrare lo leggi ad alta voce, come se presentassi un'altra persona. Codifica che chiamarsi per nome crea distanza da sé."
+      },
+      {
+       "title": "Il telecomando dei pronomi",
+       "text": "Hai un telecomando con due tasti. Premi IO e finisci dentro un acquario pieno d'acqua con i pesci nervosi. Premi TU e l'acquario si svuota e ti ritrovi fuori, in piedi, a guardarlo. Codifica che io immerge e tu o il nome distanziano."
+      },
+      {
+       "title": "La clessidra senza appunti",
+       "text": "Sei in una stanza vuota, senza foglietti, con una clessidra gigante. Sabbia che cade per uno, due, tre minuti mentre parli con te stesso in seconda persona. Codifica che la riflessione dura da 1 a 3 minuti e senza appunti."
+      },
+      {
+       "title": "La giuria con le palette",
+       "text": "Tre giudici alzano palette con voti più alti per chi si è parlato in terza persona prima di parlare. Quello che ha detto io prende voti bassi. Codifica che i giudici hanno valutato meglio la performance di chi usava tu e il nome."
+      },
+      {
+       "title": "La lavatrice del rimuginio",
+       "text": "Dopo il discorso, nella sala d'attesa, chi ha usato io è seduto dentro una lavatrice che gira con la sua faccia rossa. Chi ha usato il proprio nome sta in poltrona, calmo, con un bicchiere. Codifica meno vergogna e meno rimuginio dopo."
+      },
+      {
+       "title": "La bilancia ce la faccio",
+       "text": "Una bilancia con un piatto pieno di sassi, 'quanto è impegnativo', e uno pieno di muscoli, 'quanto penso di farcela'. Chi si chiama per nome vede il piatto dei muscoli scendere. Codifica che cambia la valutazione sfida contro minaccia."
+      }
+     ],
+     "phrases": [
+      "Non dire \"sono nervoso\". Chiediti \"perché Marco è nervoso?\" e rispondi come risponderesti a un amico.",
+      "Chi dice io ci sta dentro. Chi dice tu o il proprio nome si guarda da fuori, e da fuori si vede meglio.",
+      "La paura prima di un discorso non è un verdetto. È una domanda: ce la faccio? Cambia pronome e a volte cambia la risposta.",
+      "Chiamarti per nome in testa sembra da matti, ma in laboratorio i giudici hanno dato voti più alti a chi lo faceva.",
+      "Dopo una figuraccia, chi si è preparato in terza persona ci rimugina meno. Il pronome è gratis."
+     ],
+     "quotes": [
+      "Why did Jane feel this way? (Kross et al., 2014, istruzione ai partecipanti)",
+      "What were the underlying causes and reasons for Jane's feelings? (Kross et al., 2014)"
+     ],
+     "deep": [
+      {
+       "title": "Che cos'è e da dove viene",
+       "text": "Il self-distancing è il guardare la propria esperienza da una certa distanza, come osservatore e non come protagonista immerso. Prima si ottenevano questi effetti con tecniche visive. Kross e colleghi testano una via linguistica: riferirsi a sé con il proprio nome e con \"tu\", cioè con le parti del discorso che di solito usiamo per gli altri, invece di \"io\"."
+      },
+      {
+       "title": "Studi 1a e 1b: la distanza si sente davvero",
+       "text": "In 1a, 56 studenti ricordano un'esperienza di rabbia riflettendo per 60 secondi con \"io\" o con \"tu\" e il proprio nome. In 1b, 93 persone online (72 analizzate) fanno lo stesso con un ricordo d'ansia. Chi usa tu e il nome riporta più distanza visiva: F(1, 52) = 5,96, p = 0,018 e F(1, 67) = 4,45, p = 0,039. Il linguaggio spiega in media solo l'8% della varianza della distanza visiva, quindi le due tecniche non sono la stessa cosa."
+      },
+      {
+       "title": "Studio 2: la prima conversazione",
+       "text": "97 studentesse (89 analizzate) si preparano per 3 minuti a una conversazione filmata con uno sconosciuto, riflettendo sulle proprie emozioni con io (48) o con tu e il nome (49). I giudici valutano meglio il secondo gruppo: F(1, 82) = 7,18, p = 0,009. L'ansia prima dell'incontro non cambia (p = 0,726), ma dopo cala di più nel gruppo non-prima-persona: F(1, 86) = 4,12, p = 0,045."
+      },
+      {
+       "title": "Studio 3: il discorso davanti ai valutatori",
+       "text": "89 studenti (45 contro 44, 60 donne) preparano per 5 minuti, senza appunti, un discorso di 5 minuti su perché sono qualificati per il lavoro dei sogni, davanti a due finti valutatori e a una telecamera. Il gruppo con io mostra un aumento dell'affetto negativo, quello con tu e nome no: F(1, 83) = 8,39, p = 0,005. Meno vergogna (F(1, 82) = 7,70, p = 0,007), performance migliore (F(1, 83) = 5,43, p = 0,022), meno rimuginio dopo (F(1, 83) = 5,47, p = 0,022)."
+      },
+      {
+       "title": "Studi 4 e 5: sfida o minaccia",
+       "text": "Nello Studio 4, prima del discorso, si misurano quanto ci si aspetta sia impegnativo e quanto ci si crede capaci di affrontarlo. Il gruppo non-prima-persona vede il compito più come una sfida: F(1, 70) = 7,24, p = 0,009, con meno ansia anticipatoria: F(1, 70) = 4,78, p = 0,032 (97 reclutati, 75 analizzati). Nello Studio 5, 153 persone online scrivono di una fonte attuale di ansia sociale e l'effetto sulle valutazioni si ripete: F(1, 113) = 14,27, p < 0,001."
+      },
+      {
+       "title": "Funziona anche se sei molto ansioso?",
+       "text": "Lo Studio 6 è una meta-analisi degli studi 2-5. L'ansia sociale di tratto non modera nessun risultato: per esempio ansia anticipatoria Z = -1,21 (p = 0,226) e performance Z = -0,32 (p = 0,751). Gli autori ne concludono che gli effetti ci sono a prescindere dalla vulnerabilità all'ansia sociale. Un moderatore non significativo non dimostra l'assenza di differenze, e i campioni erano di studenti e di persone online."
+      },
+      {
+       "title": "Perché non basta dire 'me'",
+       "text": "\"Me\" è un pronome di prima persona. Negli scritti dello Studio 5 chi doveva usare io usava anche molto più \"me\" (F(1, 134) = 55,07), e io e me erano correlati: r = 0,57. Gli autori non si aspettano che me crei distanza. Applicazione mia: la regola pratica è togliere sia io sia me e mettere nome e tu."
+      },
+      {
+       "title": "Limiti dello studio",
+       "text": "Gli autori scrivono che la mediazione non è testata: i percorsi causali, per esempio se valutazioni e ansia anticipatoria si influenzano a vicenda, sono da chiarire. Lo Studio 2 ha solo donne e lo Studio 3 pochi uomini (29 su 89). Lo Studio 2 non ha mostrato effetto sull'ansia pre-incontro, risultato inatteso. Le tecniche linguistica e visiva spiegano solo in parte la stessa cosa. I campioni sono studenti e persone reclutate online, con compiti brevi. Nello Studio 4, 16 persone non sono tornate per il discorso."
+      }
+     ],
+     "tools": [
+      {
+       "title": "Il copione in terza persona prima di parlare",
+       "when": "Nei minuti prima di un discorso, un video, un colloquio o una call importante.",
+       "steps": [
+        "Prenditi da 1 a 3 minuti da solo, senza appunti in mano.",
+        "Chiediti, a voce bassa o per iscritto: \"Perché [il tuo nome] si sente così? Quali sono le cause di quello che prova [il tuo nome]?\"",
+        "Ogni volta che ti viene io o me, riformula con il tuo nome o con tu.",
+        "Nomina l'emozione (tensione, paura di sbagliare) e la causa, come faresti con un amico.",
+        "Entra solo quando hai finito di rispondere alla domanda."
+       ],
+       "note": "Si basa sulle istruzioni degli Studi 1-3 (1 minuto nello Studio 1, 3 minuti nello Studio 2), dove la tecnica ha portato valutazioni migliori e meno vergogna. Applicazione mia: nessuno studio l'ha testata su coach o su discorsi professionali. Limite: i partecipanti erano studenti con compiti brevi."
+      },
+      {
+       "title": "Riscrivere l'ansia in seconda persona con un cliente",
+       "when": "In una sessione di coaching, quando un cliente è bloccato da una situazione sociale che lo preoccupa (presentazione, incontro, conversazione difficile).",
+       "steps": [
+        "Fagli scrivere per 2 minuti la situazione che lo preoccupa, in prima persona.",
+        "Poi fagli riscrivere la stessa riflessione per 2 minuti con \"tu\" e il suo nome, senza io né me.",
+        "Chiedigli due voti da 1 a 7: \"quanto sarà impegnativa?\" e \"quanto pensi di farcela?\".",
+        "Confronta i voti con quelli di prima e fagli dire a voce cosa è cambiato.",
+        "Fagli ripetere la riscrittura da solo prima dell'evento."
+       ],
+       "note": "Si basa sugli Studi 4-5, dove le valutazioni di sfida e minaccia si misuravano con domande simili e il gruppo non-prima-persona le vedeva come più affrontabili. Applicazione mia: la sequenza in sessione e i tempi di 2 minuti. Limite: effetto misurato su compiti singoli, non su percorsi di coaching."
+      }
+     ],
+     "concepts": [],
+     "data": [
+      "Kross E. et al., J Pers Soc Psychol 2014; 106(2): 304-324. DOI 10.1037/a0035173",
+      "Studi 1a-1b: 56 e 93 persone (72 analizzate); Studi 2-3: 97 (89 analizzate) e 89 persone; Studio 4: 97 reclutati (75 analizzati); Studio 5: 153 persone online",
+      "Studio 3: affetto negativo F(1, 83) = 8,39, p = 0,005; vergogna p = 0,007; performance p = 0,022; rimuginio p = 0,022",
+      "Studio 6 (meta-analisi 2-5): l'ansia sociale di tratto non modera gli effetti",
+      "Testo completo letto: manoscritto dell'articolo, pdf dell'Università di Berkeley (rascl.studentorg.berkeley.edu)"
+     ],
+     "unclear": [],
+     "questions": [
+      {
+       "q": "Che cosa rappresenta il badge gigante con il tuo nome letto ad alta voce prima del palco?",
+       "ideal": "Che riferirsi a sé con il proprio nome o con tu, invece di io, crea distanza dall'esperienza e aiuta a regolare l'ansia sociale."
+      },
+      {
+       "q": "Spiega con parole tue cosa hanno confrontato Kross e colleghi e perché dovrebbe aiutare.",
+       "ideal": "Hanno confrontato riflettere sulle proprie emozioni con io e me contro tu e il proprio nome. Il secondo modo crea self-distancing e porta a vedere l'evento più come una sfida che come una minaccia."
+      },
+      {
+       "q": "Qual è lo strumento pratico da usare prima di un discorso?",
+       "ideal": "Da 1 a 3 minuti senza appunti, chiedersi \"perché [nome] si sente così? Quali sono le cause?\" evitando io e me, nominando emozione e causa."
+      },
+      {
+       "q": "Cosa è successo nello Studio 3 al discorso di 5 minuti davanti ai valutatori?",
+       "ideal": "Con tu e il nome: meno vergogna, performance migliore, meno rimuginio dopo e nessun aumento dell'affetto negativo (89 studenti, p tra 0,005 e 0,022)."
+      },
+      {
+       "q": "Quali sono i limiti principali dello studio?",
+       "ideal": "Mediazione non testata, campioni di studenti e persone online, compiti brevi, solo donne nello Studio 2 e pochi uomini nello Studio 3, effetto non misurato in contesti professionali."
+      }
+     ]
+    },
+    {
+     "id": "w52-ricettivita-disaccordo",
+     "chapter": "Nel disaccordo contano quattro mosse: riconoscere, concordare, ammorbidire, affermare in positivo",
+     "author": "Yeomans, Minson, Collins, Chen, Gino · Organizational Behavior and Human Decision Processes, 2020",
+     "confidence": 1,
+     "transcript": "",
+     "summary": "Quanto sembri disposto ad ascoltare chi la pensa diversamente dipende da poche mosse di linguaggio misurabili: riconoscere cosa l'altro dice, trovare un punto d'accordo, ammorbidire le affermazioni e dire cosa pensi invece di negare. Con la sola istruzione delle quattro mosse, 771 persone sono state giudicate più ricettive e più utili come futuri collaboratori anche dai loro avversari.",
+     "images": [
+      {
+       "title": "Il cartello capisco",
+       "text": "Un vigile con un cartello gigante che dice 'CAPISCO' e fa passare un'auto prima di dirle di rallentare. Codifica la prima mossa: riconoscere esplicitamente cosa dice l'altro, tipo 'I understand' o 'I see your point'."
+      },
+      {
+       "title": "Il tavolo con due sedie identiche",
+       "text": "Due persone litigano in piedi, poi una indica una sedia e dice 'su questo hai ragione' e si siedono insieme. Codifica la seconda mossa: trovare e dire un punto di accordo anche se si dissente."
+      },
+      {
+       "title": "Il cuscino sulle frasi",
+       "text": "Ogni tua frase ha un cuscino morbido legato sopra con scritto 'forse', 'in parte', 'potrebbe'. Quando la lanci non fa male. Codifica la terza mossa: ammorbidire con hedging."
+      },
+      {
+       "title": "Il timbro NO sbarrato",
+       "text": "Un timbro enorme con scritto NO e SBAGLIATO è chiuso dentro una teca di vetro, e al suo posto c'è un timbro con la scritta 'secondo me così funziona'. Codifica la quarta mossa: affermazioni positive invece di negazioni."
+      },
+      {
+       "title": "Il termometro ai manager",
+       "text": "Un dirigente in giacca guarda un termometro che segna 'sono molto ricettivo' mentre il suo compagno di tavolo, con un altro termometro, segna una cifra diversa. Codifica che l'auto-valutazione quasi non coincide con quella del partner."
+      },
+      {
+       "title": "Il thread di Wikipedia con la miccia",
+       "text": "Un lungo rotolo di commenti in cui il secondo commento ha una miccia accesa. Chi ha scritto il primo con tono meno ricettivo ha la miccia più corta. Codifica che nei post di Wikipedia chi ha ricevuto un attacco personale era stato meno ricettivo prima."
+      }
+     ],
+     "phrases": [
+      "Non devi convincere subito. Devi prima farti capire che hai capito. Con quattro mosse si misura anche.",
+      "Un \"no\" secco ti fa sembrare chiuso anche quando hai ragione. Dì cosa pensi, non cosa è sbagliato.",
+      "Dici di essere aperto? Lo dicono tutti. Gli altri ti giudicano da come parli, non da come ti senti.",
+      "Un \"su questo hai ragione\" prima del \"però\" costa due secondi e cambia il resto della conversazione.",
+      "Ammorbidire non vuol dire cedere. \"Forse\" e \"in parte\" fanno ascoltare la frase dopo."
+     ],
+     "quotes": [
+      "try to be as receptive and open-minded as you can (Yeomans et al., 2020, istruzione ai partecipanti)",
+      "willing to read, deeply think about, and fairly evaluate the views of others (Yeomans et al., 2020)"
+     ],
+     "deep": [
+      {
+       "title": "Che cos'è la conversational receptiveness",
+       "text": "È l'uso del linguaggio per comunicare la propria disponibilità a confrontarsi con attenzione con opinioni opposte. Yeomans (Imperial College), Minson (Harvard Kennedy School), Collins e Gino (Harvard Business School) e Chen (University of British Columbia) la misurano con un algoritmo interpretabile, per capire quali parole la segnalano. Lo studio è uscito su OBHDP, volume 160, 2020, pagine 131-148."
+      },
+      {
+       "title": "Studio 1: come hanno costruito l'algoritmo",
+       "text": "1.102 persone online scrivono una risposta a una persona che la pensa all'opposto su due temi (polizia e minoranze, accuse di violenza sessuale nei campus). Metà riceve istruzioni su come essere ricettiva. Altre 1.322 valutano le risposte senza sapere la condizione, circa 4,9 valutazioni per testo. Accordo tra giudici: 66,8%. L'algoritmo correla con i giudici r = 0,45 e in una coppia di risposte indovina quale sarà più ricettiva nel 65,2% dei casi, come un giudice medio (66,8%)."
+      },
+      {
+       "title": "Che cosa suona ricettivo e cosa no",
+       "text": "Nei testi ritenuti ricettivi compaiono: riconoscimento esplicito (\"I understand\", \"I see your point\"), accordo parziale (\"I agree\", \"you're right\") anche se si dissente, attenuatori come \"somewhat\" e \"might\" e parole emotive positive. Nei testi poco ricettivi: negazioni (\"no\", \"wrong\") e spiegazioni (\"because\", \"why I\"). Il \"tu\" è visto in modo positivo quando riformula la posizione dell'altro. Numero di parole e sentiment non bastano: r = 0,07 e r = 0,20."
+      },
+      {
+       "title": "Studio 2: dirigenti pubblici che discutono davvero",
+       "text": "238 persone, 119 coppie, in un programma per dirigenti pubblici nelle estati 2017 e 2018, con cinque round di conversazione su temi controversi assegnati. L'algoritmo concorda con la valutazione del partner (β = 0,29, p < 0,001) ma non con l'auto-valutazione (β = 0,05 situazionale, -0,08 disposizionale). Tra auto-valutazione e valutazione del partner la correlazione è bassa (β = 0,13, p = 0,08). Chi si dava credito per la ricettività contava formalità: titoli, ringraziamenti, assenza di parolacce."
+      },
+      {
+       "title": "Studio 3: nel campo, su Wikipedia",
+       "text": "585 coppie di thread delle pagine di discussione: uno con un attacco personale e uno di controllo, confrontati prima dell'attacco, circa 2,7 messaggi in media. Nel 60,3% dei casi la persona che poi è stata attaccata era stata meno ricettiva del suo controllo (χ² = 24, p < 0,001). Per chi ha poi attaccato: 53,6%, p = 0,082. La ricettività di chi è stato attaccato predice meglio il conflitto di quella dell'attaccante (p = 0,009)."
+      },
+      {
+       "title": "Studio 4: la ricetta in quattro mosse",
+       "text": "771 persone leggono una descrizione di quattro mosse (affermazioni positive invece di negazioni, riconoscimento esplicito, punti di accordo, attenuatori) e rispondono a chi la pensa all'opposto. 1.548 valutatori, in disaccordo con chi scrive, danno risposte più ricettive (β standardizzato 0,57), voglia di collaborare più alta (0,28) e persuasività più alta (0,24). Gli scrittori non si aspettavano l'aumento di persuasività (β = 0,05, non significativo)."
+      },
+      {
+       "title": "Perché non ci si può fidare del proprio giudizio",
+       "text": "Gli scrittori sovrastimavano l'effetto sui valutatori: collaborazione prevista 4,81 contro 4,45 reale. L'auto-valutazione e la valutazione degli altri sono quasi indipendenti. Risultato pratico (applicazione mia): per sapere se sei ricettivo non basta chiederti come ti senti, bisogna rileggere il testo con un criterio o farlo leggere a qualcuno."
+      },
+      {
+       "title": "Costi e difficoltà",
+       "text": "Gli scrittori giudicavano la ricetta più difficile da usare in futuro (β = 0,47, p < 0,001) e un po' meno probabile da riusare (β = -0,17, p = 0,081). Gli autori la descrivono come strategia faticosa. Nella condizione con la ricetta ci fu leggermente più abbandono (17,2% contro 12,6%, p = 0,056), quindi gli effetti piccoli vanno letti con cautela."
+      },
+      {
+       "title": "Limiti dello studio",
+       "text": "Gli autori scrivono che hanno studiato solo disaccordi scritti, mentre molti sono faccia a faccia, dove la risposta impulsiva potrebbe rendere più difficile essere ricettivi. Le conversazioni erano singole: in relazioni lunghe, parole senza azioni coerenti possono sembrare \"cheap talk\". Lo studio sul campo è correlazionale e usa l'algoritmo, non giudici umani. L'accordo tra giudici è moderato (ICC 0,40). I temi sono politici e i partecipanti erano in gran parte reclutati online."
+      }
+     ],
+     "tools": [
+      {
+       "title": "La ricetta in 4 mosse prima di rispondere a chi la pensa diversamente",
+       "when": "In una discussione tesa, in un messaggio a un cliente o a un collega che dissente, in una conversazione in famiglia.",
+       "steps": [
+        "Riconosci con parole tue cosa ha detto: \"Capisco che per te il punto è...\".",
+        "Trova un punto su cui sei davvero d'accordo e dillo prima del tuo dissenso.",
+        "Ammorbidisci le tue affermazioni con \"forse\", \"in parte\", \"a volte\", \"potrebbe\".",
+        "Formula il tuo punto in positivo: di' cosa pensi o proponi, evita \"no\" e \"sbagliato\".",
+        "Solo dopo, fai la tua obiezione o la tua richiesta."
+       ],
+       "note": "Si basa sullo Studio 4 (le quattro mosse della ricetta) e sul fatto che i valutatori erano più disposti a collaborare con chi le usava. Limite: era scrittura, su temi politici; faccia a faccia è più difficile e le parole devono essere coerenti con i fatti."
+      },
+      {
+       "title": "Il controllo prima di inviare",
+       "when": "Prima di mandare una mail o un messaggio in una discussione che si sta scaldando.",
+       "steps": [
+        "Rileggi il messaggio e sottolinea ogni negazione (no, mai, sbagliato).",
+        "Riscrivi ogni negazione dicendo cosa proponi o pensi.",
+        "Cerca catene di \"perché\": tieni la ragione più forte e taglia il resto.",
+        "Controlla che ci siano una frase di riconoscimento e un punto d'accordo.",
+        "Fai leggere il messaggio a una persona neutra e chiedile solo: \"come ti suona?\"."
+       ],
+       "note": "Si basa sullo Studio 1 (negazioni e spiegazioni come segnali di bassa ricettività) e sullo Studio 2 (l'auto-valutazione non coincide con quella del partner). Applicazione mia: il controllo in cinque passi e la lettura da parte di una terza persona. Limite: è stato testato in conversazioni scritte."
+      },
+      {
+       "title": "Il confronto tra come ti vedi e come ti vedono",
+       "when": "In sessione con un cliente che dice di essere aperto ma che gli altri trovano chiuso.",
+       "steps": [
+        "Chiedigli un voto da 1 a 7 alla propria ricettività in una conversazione recente.",
+        "Fai valutare la stessa conversazione da chi l'ha vissuta, con la stessa scala.",
+        "Metti accanto i due voti e cerca insieme nel testo quali frasi hanno pesato.",
+        "Verifica se il cliente si dà credito per formalità (grazie, titoli) più che per riconoscere la posizione dell'altro.",
+        "Allena una sola mossa per volta e ripeti il confronto."
+       ],
+       "note": "Si basa sullo Studio 2 (correlazione bassa tra auto-valutazione e valutazione del partner e credito dato alle formalità). Applicazione mia: la procedura in cinque passi. Limite: lo studio non ha testato un percorso di coaching."
+      }
+     ],
+     "concepts": [],
+     "data": [
+      "Yeomans M., Minson J., Collins H., Chen F., Gino F., Organ Behav Hum Decis Process 2020; 160: 131-148. DOI 10.1016/j.obhdp.2020.03.011",
+      "Studio 1: 1.102 scrittori e 1.322 valutatori; accordo 66,8%; r = 0,45 tra algoritmo e valutatori",
+      "Studio 2: 238 persone in 119 coppie; algoritmo e partner β = 0,29; auto-valutazione non correlata",
+      "Studio 3: 585 coppie di thread su Wikipedia; 60,3% delle persone poi attaccate meno ricettive del controllo",
+      "Studio 4: 771 scrittori, 1.548 valutatori; ricettività β = 0,57; collaborazione 0,28; persuasività 0,24",
+      "Testo completo letto: manoscritto accettato, archivio dell'Imperial College (spiral.imperial.ac.uk)"
+     ],
+     "unclear": [],
+     "questions": [
+      {
+       "q": "Che cosa rappresenta il vigile con il cartello CAPISCO?",
+       "ideal": "La prima mossa della ricetta: riconoscere esplicitamente la posizione dell'altro prima di dire la propria."
+      },
+      {
+       "q": "Quali sono le quattro mosse della ricetta con cui gli autori hanno reso le persone più ricettive?",
+       "ideal": "Affermazioni positive invece di negazioni, riconoscimento esplicito della comprensione, trovare punti di accordo, ammorbidire con hedging."
+      },
+      {
+       "q": "Qual è lo strumento pratico da usare prima di inviare un messaggio in una discussione?",
+       "ideal": "Rileggere, riscrivere le negazioni in positivo, tagliare le catene di perché, controllare che ci siano riconoscimento e un punto d'accordo, e far leggere il messaggio a una persona neutra."
+      },
+      {
+       "q": "Cosa ha trovato lo Studio 2 sul rapporto tra auto-valutazione e valutazione del partner?",
+       "ideal": "Che l'auto-valutazione quasi non correla con quella del partner (β = 0,13, p = 0,08) e non con l'algoritmo, mentre algoritmo e partner concordano (β = 0,29)."
+      },
+      {
+       "q": "Quali sono i limiti principali?",
+       "ideal": "Solo testo scritto, conversazioni singole, temi politici e campioni online, strategia faticosa, studio sul campo correlazionale; parole senza fatti possono sembrare cheap talk."
+      }
+     ]
+    },
+    {
+     "id": "w52-seneca-post-amicitiam",
+     "chapter": "Prima giudica, poi fidati: la fiducia piena si dà dopo l'amicizia, non prima",
+     "author": "Seneca, Epistulae morales ad Lucilium, libro I, lettera 3, paragrafi 2-4",
+     "confidence": 1,
+     "transcript": "",
+     "summary": "Seneca a Lucilio: con l'amico si discute di tutto, ma prima si discute dell'amico. \"Post amicitiam credendum est, ante amicitiam iudicandum\": prima dell'amicizia si giudica, dopo ci si fida. Chi inverte l'ordine, ama prima e giudica poi. Con chi ancora non conosci, di' solo ciò che diresti anche a un nemico.",
+     "images": [
+      {
+       "title": "Il processo prima del banchetto",
+       "text": "Una tavola imbandita in fondo a un'aula di tribunale. Prima di sederti devi interrogare il candidato amico sul banco dei testimoni, con la lente d'ingrandimento. Codifica ante amicitiam iudicandum: prima dell'amicizia si giudica."
+      },
+      {
+       "title": "La porta spalancata dopo la lente",
+       "text": "Una porta con una lente d'ingrandimento incollata sopra. Dopo il controllo la porta si spalanca e la chiave resta infilata dentro, dalla parte dell'amico. Codifica post amicitiam credendum est: dopo l'amicizia ci si fida."
+      },
+      {
+       "title": "Il grembiule al contrario",
+       "text": "Un cuoco con il grembiule infilato dalla parte sbagliata prima ama il piatto poi lo assaggia. Teofrasto, con il cappello da insegnante, lo guarda scuotendo la testa. Codifica che chi prima ama e poi giudica sbaglia l'ordine."
+      },
+      {
+       "title": "Il petto armadio aperto",
+       "text": "Una persona apre la camicia e al posto del petto c'è un armadio spalancato con tutti i cassetti aperti, e un amico ci guarda dentro. Codifica toto illum pectore admitte: accoglilo con tutto il cuore."
+      },
+      {
+       "title": "La lettera al nemico",
+       "text": "Scrivi una lettera e prima di spedirla la leggi ad alta voce davanti al tuo peggior nemico che incrocia le braccia. Se vuoi nasconderla, non la spedisci. Codifica ciò che non confideresti a un nemico non lo confidi a chi ancora non è un amico."
+      },
+      {
+       "title": "La statua che si anima",
+       "text": "Una statua di cera ricevuta in regalo prende vita quando le dici 'sei leale'. Codifica fidelem si putaveris, facies: se lo ritieni leale, lo rendi tale."
+      }
+     ],
+     "phrases": [
+      "Prima giudico, poi mi fido. Chi fa il contrario non è generoso, è sbadato.",
+      "Fidarsi dopo, non prima. Altrimenti non è amicizia, è un anticipo che non riavrai.",
+      "A chi non conosco dico solo ciò che direi anche a un nemico. Il resto aspetta.",
+      "Fidarsi di tutti è un difetto, non fidarsi di nessuno anche. Il primo però ha più stile.",
+      "Se tratti uno da leale, gli hai già dato un motivo per esserlo."
+     ],
+     "quotes": [
+      "Tu vero omnia cum amico delibera, sed de ipso prius: post amicitiam credendum est, ante amicitiam iudicandum. (Seneca, Ep. 3.2)",
+      "Con l'amico discuti pure ogni cosa, ma prima discuti dell'amico stesso: dopo l'amicizia bisogna fidarsi, prima dell'amicizia bisogna giudicare. (Seneca, Ep. 3.2, traduzione mia)",
+      "Cum placuerit fieri, toto illum pectore admitte; tam audaciter cum illo loquere quam tecum. (Seneca, Ep. 3.2)",
+      "Quando hai deciso che lo sarà, accoglilo con tutto il cuore: con lui parla con la stessa franchezza con cui parli con te stesso. (Seneca, Ep. 3.2, traduzione mia)",
+      "Fidelem si putaveris, facies. (Seneca, Ep. 3.3)",
+      "Se lo riterrai leale, lo renderai tale. (Seneca, Ep. 3.3, traduzione mia)"
+     ],
+     "deep": [
+      {
+       "title": "Dove sta e a chi è rivolta",
+       "text": "La frase è nella lettera 3 del primo libro delle Epistulae morales, lettere di Seneca a Lucilio. Lucilio ha mandato la lettera tramite un \"amico\" e nella stessa lettera lo ha chiamato amico e ha detto di non raccontargli tutto. Seneca nota che con la stessa lettera lo ha affermato e negato, e da lì parte il discorso sulla vera amicizia (Ep. 3.1)."
+      },
+      {
+       "title": "Il significato della frase",
+       "text": "Per Seneca non si può dire amico qualcuno di cui non ti fidi quanto di te stesso. L'ordine delle operazioni è però chiaro: prima si valuta la persona (\"iudicandum\"), poi, una volta stretta l'amicizia, ci si fida (\"credendum\"). Il verbo delibera dice che con l'amico si discute ogni decisione, ma prima si discute dell'amico stesso."
+      },
+      {
+       "title": "Chi sbaglia l'ordine: Teofrasto",
+       "text": "Seneca scrive che chi inverte i passaggi \"confonde i doveri\" (praepostero officia permiscent) e va contro i precetti di Teofrasto: quando hanno amato giudicano, e non amano dopo aver giudicato. È un errore di sequenza, non di sentimento: sentimento e giudizio ci sono entrambi, ma nell'ordine sbagliato."
+      },
+      {
+       "title": "Come si entra nell'amicizia",
+       "text": "Seneca dà due istruzioni: \"diu cogita\", pensa a lungo se accogliere qualcuno nell'amicizia, e quando hai deciso \"toto pectore admitte\", accoglilo con tutto il cuore, parlando con lui con la stessa audacia con cui parli con te. La riflessione è lunga, ma la fiducia, quando arriva, è piena."
+      },
+      {
+       "title": "Il paradosso del sospetto",
+       "text": "In 3.3 Seneca scrive \"Fidelem si putaveris, facies\": se lo riterrai leale, lo renderai tale. Aggiunge che alcuni hanno insegnato a ingannare per paura di essere ingannati e, sospettando, hanno dato agli altri il diritto di sbagliare. Il sospetto continuo ha un costo: educa l'altro a tradirti."
+      },
+      {
+       "title": "Il contrappeso: prudenza con chi non è amico",
+       "text": "Sempre in 3.3 Seneca consiglia di vivere in modo da non affidare a te stesso nulla che non potresti affidare anche a un nemico, ma con l'amico di mescolare tutte le preoccupazioni e i pensieri. In 3.4 mette in guardia da due estremi, fidarsi di tutti e di nessuno: sono entrambi difetti, il primo più onorevole, il secondo più sicuro."
+      },
+      {
+       "title": "Come non leggerla",
+       "text": "Tagliata a metà la frase cambia segno. \"Post amicitiam credendum est\" da sola sembra un invito a fidarsi ciecamente. \"Ante amicitiam iudicandum\" da sola sembra un invito alla diffidenza. Seneca le tiene insieme: giudizio prima, fiducia piena dopo, e prudenza con chi non ha ancora superato il giudizio."
+      },
+      {
+       "title": "Quando usarla oggi",
+       "text": "Applicazione mia: nel coaching serve con clienti che aprono troppo in fretta, che si espongono con chiunque, o che non si fidano mai di nessuno, anche del proprio team. Serve anche da criterio nelle prime riunioni: cosa dire a chi non conosci e cosa tenere per chi ha superato il giudizio."
+      },
+      {
+       "title": "Limiti della lettura",
+       "text": "Il testo parla di amicizia tra due persone, non di rapporti professionali, quindi l'uso nel lavoro è un'estensione. Le traduzioni italiane delle frasi sono mie; il testo latino e la numerazione dei paragrafi sono verificati sul testo di The Latin Library e controllati sulla traduzione inglese di Gummere."
+      }
+     ],
+     "tools": [
+      {
+       "title": "La frase intera, in due tempi",
+       "when": "In una conversazione o in un video, quando parli di fiducia e di quanto aprirsi con gli altri.",
+       "steps": [
+        "Di' prima \"ante amicitiam iudicandum\": prima dell'amicizia si giudica.",
+        "Spiega cosa vuol dire giudicare: osservare come l'altro tratta ciò che gli affidi, poco alla volta.",
+        "Di' poi \"post amicitiam credendum est\": dopo l'amicizia ci si fida.",
+        "Chiudi con \"toto pectore\": quando ti fidi, fallo senza metà misure.",
+        "Aggiungi che l'ordine conta: chi ama prima e giudica dopo ha invertito i passaggi."
+       ],
+       "note": "Si basa su Seneca, Ep. 3.2 (post amicitiam credendum est, ante amicitiam iudicandum; toto pectore admitte). La sequenza in cinque passi è applicazione mia. Limite: Seneca parla di amicizia, non di rapporti professionali."
+      },
+      {
+       "title": "Il filtro del nemico",
+       "when": "Prima di dire o scrivere qualcosa di personale a qualcuno che non è ancora un amico: un nuovo cliente, un collega, un conoscente.",
+       "steps": [
+        "Chiediti: \"direi la stessa cosa anche al mio peggior nemico?\".",
+        "Se sì, dillo senza problemi.",
+        "Se no, tienilo per dopo e dai un'informazione più generica.",
+        "Con chi ha già superato il giudizio, rimuovi il filtro e condividi anche ciò che ti pesa.",
+        "Rivedi il giudizio ogni tanto: chi era in prova può passare dall'altra parte."
+       ],
+       "note": "Si basa su Ep. 3.3 (ita vive ut nihil tibi committas nisi quod committere etiam inimico tuo possis; con l'amico omnes curas, omnes cogitationes tuas misce). La procedura in cinque passi è applicazione mia. Limite: è un criterio prudente, non un metodo infallibile."
+      },
+      {
+       "title": "La fiducia che crea lealtà",
+       "when": "Con un collaboratore o un cliente su cui hai già fatto il tuo giudizio e vuoi consolidare il rapporto.",
+       "steps": [
+        "Scegli una cosa piccola ma vera di cui affidargli la responsabilità.",
+        "Dillo apertamente: \"su questo mi fido di te\".",
+        "Dagli spazio senza controllarlo ogni ora.",
+        "Se mantiene, aumenta un po' la fiducia; se non mantiene, ridiscuti il giudizio, non il tuo valore.",
+        "Ricordati che il sospetto continuo insegna a tradire."
+       ],
+       "note": "Si basa su Ep. 3.3 (fidelem si putaveris, facies; alcuni hanno insegnato a ingannare per paura di essere ingannati). Applicazione mia: i passi pratici. Limite: Seneca non porta dati, è un'osservazione morale."
+      }
+     ],
+     "concepts": [],
+     "data": [
+      "Seneca, Epistulae morales ad Lucilium I, 3, 2-4",
+      "Testo latino verificato su The Latin Library (thelatinlibrary.com/sen/seneca.ep1.shtml), lettera III",
+      "Controllo sul senso: traduzione inglese di R. M. Gummere, Letter III, Standard Ebooks",
+      "Teofrasto è citato da Seneca in 3.2 come autore del precetto sull'ordine tra giudizio e amicizia"
+     ],
+     "unclear": [],
+     "questions": [
+      {
+       "q": "Quale frase di Seneca è rappresentata dalla porta spalancata dopo la lente d'ingrandimento e a cosa serve?",
+       "ideal": "Post amicitiam credendum est, ante amicitiam iudicandum: prima dell'amicizia si giudica, dopo ci si fida. Serve a dosare la fiducia in una relazione."
+      },
+      {
+       "q": "Cosa succede, secondo Seneca, a chi inverte l'ordine?",
+       "ideal": "Confonde i doveri, va contro il precetto di Teofrasto: ama prima e giudica poi, invece di giudicare e poi amare."
+      },
+      {
+       "q": "Cosa significa \"fidelem si putaveris, facies\" e che rischio descrive subito dopo?",
+       "ideal": "Se lo riterrai leale, lo renderai tale. Il rischio è il sospetto continuo: chi teme di essere ingannato insegna a ingannare."
+      },
+      {
+       "q": "Qual è lo strumento pratico del filtro del nemico?",
+       "ideal": "Prima di dire qualcosa di personale a chi non è ancora un amico, chiediti se lo diresti anche al peggior nemico; se no, trattienilo."
+      },
+      {
+       "q": "Quale errore di lettura va evitato con questa frase?",
+       "ideal": "Citarla a metà: la prima parte sembra fiducia cieca, la seconda diffidenza. Seneca le tiene insieme e consiglia prudenza con chi non è ancora amico."
       }
      ]
     }

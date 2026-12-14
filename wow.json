@@ -1,5 +1,5 @@
 {
- "v": 7,
+ "v": 8,
  "cards": [
   {
    "id": "wow-cieco-che-vede",
@@ -317,6 +317,56 @@
    "warn": "Il campione è piccolo (12 camminatori, 9 parenti, 17 sconosciuti) e il contesto è un rito reale, quindi ci sono variabili non controllate. Gli autori non hanno misurato il respiro, che può influire sul battito, e dicono che non è chiaro se l'arousal condiviso produca l'esperienza collettiva o ne sia l'effetto. Il testo riporta in un punto 6 spettatori imparentati invece di 9. Non significa che due persone vicine abbiano sempre il cuore sincronizzato: è sincronia delle dinamiche, in un rito molto intenso.",
    "src": [
     "Konvalinka I. et al., Synchronized arousal between performers and related spectators in a fire-walking ritual, PNAS 2011;108(20):8514-8519. DOI 10.1073/pnas.1016955108 (PMC3100954)"
+   ]
+  },
+  {
+   "id": "wow-coniglio-cutaneo",
+   "kind": "trucco",
+   "title": "Tocchi rapidi in due punti del braccio: senti un coniglietto che salta dove nessuno ti ha toccato",
+   "say": "Ti tocco in due punti e tu senti qualcosa che salta in mezzo. Lì in mezzo non ti ho toccato, l'hai inventato tu.",
+   "scene": "A casa o a cena con un amico o la tua ragazza. Dici: \"Chiudi gli occhi, ti faccio sentire un coniglio\". Gli appoggi l'avambraccio sul tavolo e fai una raffica di tocchi con la punta del dito vicino al polso, poi senza pausa una raffica più su. Poi gli chiedi di dirti dove ha sentito i tocchi. Mostri che la sensazione di saltelli tra i due punti non ha un tocco vero sotto.",
+   "steps": [
+    "Fagli appoggiare l'avambraccio sul tavolo, palmo in giù, e fagli chiudere gli occhi.",
+    "Fai almeno tre tocchi leggeri e veloci con la punta del dito vicino al polso.",
+    "Senza fermarti, passa a tre tocchi veloci a una decina di centimetri più su, verso il gomito.",
+    "Chiedigli di descrivere dove ha sentito i tocchi: dirà che saltellavano lungo il braccio.",
+    "Poi ripeti più lentamente: l'illusione si attenua e sente i tocchi dove sono davvero."
+   ],
+   "why": "Il cervello usa un'aspettativa: gli oggetti che toccano la pelle di solito si muovono lentamente. Quando i tocchi in due punti sono troppo rapidi per essere compatibili con quell'aspettativa, la percezione avvicina i punti e riempie lo spazio in mezzo con un movimento credibile. Goldreich lo modella con un osservatore bayesiano: la pelle dell'avambraccio ha scarsa risoluzione (circa 1 cm), quindi l'aspettativa pesa molto. Più i tocchi sono lenti, più la percezione si avvicina alla realtà.",
+   "facts": [
+    "Goldreich, PLoS ONE 2007: con tre o più tocchi in due punti della pelle si percepisce un oggetto che salta lungo la pelle e atterra anche su zone mai toccate.",
+    "Il testo riporta che il tocco illusorio si sente anche con la pelle intermedia anestetizzata, quindi nasce nel sistema nervoso centrale e non nella pelle.",
+    "Risoluzione tattile: circa 1 cm sull'avambraccio, 0,4 cm sulla fronte e 0,1 cm sul dito. Sul dito l'accorciamento percepito è molto minore.",
+    "Il modello bayesiano (con l'aspettativa di movimento lento) spiega tra l'80 e il 95% della varianza dei dati in cinque studi di illusioni tattili."
+   ],
+   "warn": "Il paper è un modello teorico che spiega dati di altri studi: non ha eseguito lui l'esperimento sul coniglio. Il testo dice \"tre o più tocchi in due siti\", ma non dà una velocità ideale in secondi per la prova casalinga, quindi i passi sono una mia applicazione. Funziona meno sulla punta delle dita, dove la pelle distingue bene i punti, e se i tocchi sono lenti. Non conta come mentalismo: non indovini niente, mostri un'illusione.",
+   "src": [
+    "Goldreich D. A Bayesian perceptual model replicates the cutaneous rabbit and other tactile spatiotemporal illusions. PLoS ONE 2007. DOI 10.1371/journal.pone.0000333 (PMC1828626)"
+   ]
+  },
+  {
+   "id": "wow-sbadiglio-legami",
+   "kind": "trucco",
+   "title": "Lo sbadiglio passa più in fretta e più spesso tra chi si vuole bene",
+   "say": "Non si sbadiglia a caso: si sbadiglia con chi ci sta a cuore. Fammi sbadigliare e ti dico chi ti è più vicino.",
+   "scene": "A cena con amici, famiglia o la comitiva, a tavola o sul divano. Sbadigli apertamente una volta e guardi chi risponde e dopo quanto tempo. Poi racconti lo studio: chi ti è più legato sbadiglia più spesso e più in fretta, gli sconosciuti più tardi e meno. Fallo con ironia, senza dare il voto a nessuno.",
+   "steps": [
+    "Racconta che dei ricercatori hanno osservato per un anno gli sbadigli di 109 adulti nella vita normale: al lavoro, a pranzo, sui mezzi.",
+    "Dì che hanno contato gli sbadigli entro 3 minuti da quello di un'altra persona.",
+    "Spiega che l'unica variabile che contava era quanto erano legate le persone: sconosciuti, conoscenti, amici, parenti o partner.",
+    "Fai notare che né il sesso né la nazionalità né il contesto cambiavano il risultato.",
+    "Sbadiglia e guarda chi risponde: più è stretto il legame, più facilmente e più presto succede."
+   ],
+   "why": "Gli autori leggono il contagio dello sbadiglio come un indicatore di empatia: le risposte emotive e comportamentali automatiche sono più forti verso chi ci è più vicino (parenti, amici), secondo un gradiente parenti, amici, conoscenti, sconosciuti. Il contagio non dipende dalla modalità sensoriale: basta il suono o la vista, e il testo cita studi in cui bastava leggerne.",
+   "facts": [
+    "Norscia e Palagi, PLoS ONE 2011: osservazioni per un anno su 109 adulti (56 donne, 53 uomini) di Europa, Nord America, Asia e Africa, in contesti naturali, con 480 episodi analizzati.",
+    "L'unica variabile rimasta nel modello migliore sul contagio è il legame sociale: F = 17,957, P < 0,001.",
+    "Frequenza media del contagio: 0,386 tra conoscenti, 0,519 tra amici, 0,850 tra parenti stretti e partner.",
+    "Gli sconosciuti e i conoscenti rispondevano con ritardo maggiore (entro 3 minuti) rispetto ad amici e parenti: effetto del legame P = 0,038."
+   ],
+   "warn": "È uno studio osservazionale, non un esperimento, e i legami erano classificati dagli autori. Il contagio è un'indicazione di gruppo: non si può dedurre il legame di una singola coppia da un singolo sbadiglio. Gli autori dicono che per vedere differenze di sesso serve un'analisi diversa. Il contagio è stato registrato solo se la risposta arrivava entro 3 minuti. Non è mentalismo: non indovini niente.",
+   "src": [
+    "Norscia I, Palagi E. Yawn contagion and empathy in Homo sapiens. PLoS ONE 2011. DOI 10.1371/journal.pone.0028472 (PMC3233580)"
    ]
   }
  ]
